@@ -7,6 +7,17 @@ import { createHash } from 'node:crypto';
 import { build, inspectGlb, inspectTextureCoordinates, loadModels, projectRoot } from '../scripts/build.mjs';
 import { createDemo } from '../scripts/demo.mjs';
 import { syncAssets } from '../scripts/asset-metadata.mjs';
+import { matchesFilters } from '../static/assets/catalogue.js';
+
+test('tag filters match exact tags and combine with category and accent-insensitive search', () => {
+  const card = { category: 'vehicles', tags: ['railway', 'DDR'], search: 'Sächsische IV K locomotive' };
+  assert.ok(matchesFilters(card, { tag: 'DDR' }));
+  assert.ok(matchesFilters(card, { tag: 'railway', category: 'vehicles', q: 'sachsische locomotive' }));
+  assert.equal(matchesFilters(card, { tag: 'rail' }), false);
+  assert.equal(matchesFilters(card, { tag: 'railway', category: 'houses' }), false);
+  assert.equal(matchesFilters(card, { tag: 'railway', q: 'bus' }), false);
+  assert.ok(matchesFilters(card, {}));
+});
 
 async function fixture(t) {
   const root = await mkdtemp(path.join(tmpdir(), 'ddr-archive-test-'));
@@ -76,6 +87,10 @@ test('library asset.json drives pages and search, remains portable, and filters 
   const home = await readFile(path.join(root, 'dist/index.html'), 'utf8');
   assert.match(home, /Handgebautes Modell/);
   assert.match(home, /railway saxony/);
+  assert.match(home, /name="tag"/);
+  assert.match(home, /data-tags="\[&quot;houses&quot;,&quot;railway&quot;,&quot;saxony&quot;\]"/);
+  assert.match(home, /href="index.html\?tag=railway#collection"/);
+  assert.match(html, /href="..\/..\/index.html\?tag=saxony#collection"/);
   const copy = await readFile(path.join(root, 'content/assets/test-object/asset.json'), 'utf8');
   assert.doesNotMatch(copy, /privateWorkingNotes|never enter/);
   const catalogue = JSON.parse(await readFile(path.join(root, 'dist/catalogue.json')));

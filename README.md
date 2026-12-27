@@ -28,7 +28,7 @@ This builds and serves `.preview/`, with a clearly labelled generated test objec
 ## What is included
 
 - Static home, about, reuse and model pages, readable without JavaScript.
-- Catalogue search and category filters, with shareable filter URLs.
+- Catalogue search, category and exact-tag filters, with shareable URLs. Tags on cards and model pages link back to the filtered collection.
 - A poster-first glTF/GLB viewer with rotation, zoom, reset, fullscreen and error recovery.
 - Viewer code and model data loaded only after choosing **View in 3D**.
 - Self-hosted `@google/model-viewer` 4.4.0, with upstream licence notices.

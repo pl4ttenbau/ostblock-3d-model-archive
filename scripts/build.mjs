@@ -213,12 +213,18 @@ function layout(site, { title, description = site.description, depth = 0, active
 </html>\n`;
 }
 
+function tagLinks(model, depth = 0) {
+  const tags = [...new Set(model.tags || [])];
+  return tags.length ? `<ul class="tag-list" aria-label="Model tags">${tags.map((tag) => `<li><a class="tag" data-tag-link="${escape(tag)}" href="${href(depth, 'index.html?tag=' + encodeURIComponent(tag) + '#collection')}">${escape(tag)}</a></li>`).join('')}</ul>` : '';
+}
+
 function card(model) {
-  return `<li class="model-card" data-model-card data-category="${escape(model.category)}" data-search="${escape([model.title, model.summary, model.nameDe, model.descDe, ...(model.tags || []), model.place, model.period, categories[model.category]].filter(Boolean).join(' '))}">
+  return `<li class="model-card" data-model-card data-category="${escape(model.category)}" data-tags="${escape(JSON.stringify(model.tags || []))}" data-search="${escape([model.title, model.summary, model.nameDe, model.descDe, ...(model.tags || []), model.place, model.period, categories[model.category]].filter(Boolean).join(' '))}">
     <a href="models/${escape(model.slug)}/index.html" tabindex="-1" aria-hidden="true"><img src="${escape(model.preview.poster)}" alt="" loading="lazy" width="640" height="480"></a>
     <h3><a href="models/${escape(model.slug)}/index.html">${escape(model.title)}</a></h3>
     <p class="metadata">${escape([categories[model.category], model.place].filter(Boolean).join(' / '))}</p>
     <p>${escape(model.summary)}</p>
+    ${tagLinks(model)}
   </li>`;
 }
 
@@ -238,6 +244,7 @@ function home(site, models, demo) {
       <form class="filters" data-filters role="search" aria-label="Filter the collection">
         <label>Search the collection<input type="search" name="q" placeholder="Name, place or subject"${models.length ? '' : ' disabled'}></label>
         <label>Category<select name="category"${models.length ? '' : ' disabled'}><option value="">All categories</option>${Object.entries(categories).map(([key, label]) => `<option value="${key}">${label}</option>`).join('')}</select></label>
+        <label>Tag<select name="tag"${models.length ? '' : ' disabled'}><option value="">All tags</option>${[...new Set(models.flatMap((model) => model.tags || []))].sort((a, b) => a.localeCompare(b, 'en')).map((tag) => `<option value="${escape(tag)}">${escape(tag)}</option>`).join('')}</select></label>
         <button class="button secondary" type="reset"${models.length ? '' : ' disabled'}>Clear filters</button>
       </form>
       ${models.length ? `<noscript><p>The full collection is shown below. Searching and filtering require JavaScript.</p></noscript><ul class="model-grid">${models.map(card).join('\n')}</ul>` : `<div class="empty-state"><div><h3>The first models are being prepared.</h3><p>The collection will open with a small selection of reviewed models, their source files and the stories behind them.</p><a href="about/index.html">Read about the archive</a></div></div>`}
@@ -263,7 +270,7 @@ function modelPage(site, model, demo) {
   <div class="wrap">
     <p class="breadcrumb"><a href="${href(depth, 'index.html#collection')}">Back to the collection</a></p>
     ${demo && model.slug === 'viewer-demonstration' ? '<p class="notice">Technical test object. This is a viewer demonstration, not a reconstruction of a DDR object.</p>' : ''}
-    <header class="model-heading"><h1>${escape(model.title)}</h1><p>${escape(model.summary)}</p></header>
+    <header class="model-heading"><h1>${escape(model.title)}</h1><p>${escape(model.summary)}</p>${tagLinks(model, depth)}</header>
     <section class="viewer" data-viewer data-src="${href(depth, model.preview.src)}" data-alt="${escape(model.preview.alt)}" aria-label="3D preview of ${escape(model.title)}">
       <div class="viewer-stage" data-viewer-stage><img class="viewer-poster" data-viewer-poster src="${href(depth, model.preview.poster)}" alt="${escape(model.preview.alt)}" width="960" height="640"><button class="button viewer-open" data-viewer-open type="button">View in 3D</button></div>
       <div class="viewer-toolbar" data-viewer-controls hidden><button class="button secondary" data-viewer-reset type="button">Reset view</button><button class="button secondary" data-viewer-fullscreen type="button">Fullscreen</button><button class="button secondary" data-viewer-close type="button">Close 3D view</button></div>

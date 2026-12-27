@@ -154,3 +154,9 @@ input, select { min-height: 2.8rem; padding: .5rem .65rem; font-size: 1rem; font
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
+
+.tag-list { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; margin: .75rem 0 1rem; }
+.filters { flex-wrap: wrap; }
+.tag-list li { margin: 0; }
+.tag { display: inline-block; padding: .2rem .55rem; border: 1px solid var(--ink); color: var(--ink); background: var(--white); font-size: .8125rem; text-decoration: none; overflow-wrap: anywhere; }
+.tag:hover, .tag[aria-current="true"] { color: var(--white); background: var(--accent); border-color: var(--accent); text-decoration: none; }

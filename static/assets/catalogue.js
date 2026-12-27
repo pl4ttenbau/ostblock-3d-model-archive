@@ -1,55 +1,72 @@
-const form = document.querySelector('[data-filters]');
+const normalise = (value) => value.normalize('NFKD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase();
 
+export function matchesFilters(card, { q = '', category = '', tag = '' } = {}) {
+  const terms = normalise(q.trim()).split(/\s+/).filter(Boolean);
+  return (!category || card.category === category)
+    && (!tag || card.tags.includes(tag))
+    && terms.every((term) => normalise(card.search).includes(term));
+}
+
+const form = globalThis.document?.querySelector('[data-filters]');
 if (form) {
   const search = form.querySelector('[name="q"]');
   const category = form.querySelector('[name="category"]');
-  const cards = [...document.querySelectorAll('[data-model-card]')];
+  const tag = form.querySelector('[name="tag"]');
+  const cards = [...document.querySelectorAll('[data-model-card]')].map((element) => ({
+    element, category: element.dataset.category,
+    tags: JSON.parse(element.dataset.tags || '[]'), search: element.dataset.search
+  }));
   const count = document.querySelector('[data-result-count]');
   const empty = document.querySelector('[data-no-results]');
-  const params = new URLSearchParams(location.search);
-  const normalise = (value) => value.normalize('NFKD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase();
+  const selectedOption = (select, value) => [...select.options].find((option) => option.value === value)?.value || '';
 
-  search.value = params.get('q') || '';
-  if ([...category.options].some((option) => option.value === params.get('category'))) {
-    category.value = params.get('category');
+  function readUrl() {
+    const params = new URLSearchParams(location.search);
+    search.value = params.get('q') || '';
+    category.value = selectedOption(category, params.get('category'));
+    tag.value = selectedOption(tag, params.get('tag'));
   }
 
-  function filter(updateUrl = true) {
-    const terms = normalise(search.value.trim()).split(/\s+/).filter(Boolean);
+  function filter(updateUrl = true, push = false) {
     let visible = 0;
     for (const card of cards) {
-      const matches = (!category.value || card.dataset.category === category.value)
-        && terms.every((term) => normalise(card.dataset.search).includes(term));
-      card.hidden = !matches;
+      const matches = matchesFilters(card, { q: search.value, category: category.value, tag: tag.value });
+      card.element.hidden = !matches;
       visible += Number(matches);
     }
     count.textContent = `${visible} ${visible === 1 ? 'model' : 'models'}`;
     empty.hidden = !cards.length || visible > 0;
+    for (const link of document.querySelectorAll('[data-tag-link]')) {
+      if (link.dataset.tagLink === tag.value) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
     if (updateUrl) {
       const next = new URL(location.href);
-      search.value.trim() ? next.searchParams.set('q', search.value.trim()) : next.searchParams.delete('q');
-      category.value ? next.searchParams.set('category', category.value) : next.searchParams.delete('category');
-      history.replaceState(null, '', next);
+      for (const [key, value] of [['q', search.value.trim()], ['category', category.value], ['tag', tag.value]]) {
+        value ? next.searchParams.set(key, value) : next.searchParams.delete(key);
+      }
+      if (push) history.pushState(null, '', next);
+      else history.replaceState(null, '', next);
     }
   }
 
   form.addEventListener('submit', (event) => { event.preventDefault(); filter(); });
   search.addEventListener('input', () => filter());
   category.addEventListener('change', () => filter());
-  form.addEventListener('reset', (event) => {
-    // The native reset runs after its event; filtering in a microtask can read
-    // the old values in some browsers. Clear these controls explicitly.
+  tag.addEventListener('change', () => filter());
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest?.('[data-tag-link]');
+    if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    search.value = '';
-    category.value = '';
+    tag.value = selectedOption(tag, link.dataset.tagLink);
+    filter(true, true);
+  });
+  form.addEventListener('reset', (event) => {
+    event.preventDefault();
+    search.value = ''; category.value = ''; tag.value = '';
     filter();
   });
-  window.addEventListener('popstate', () => {
-    const current = new URLSearchParams(location.search);
-    search.value = current.get('q') || '';
-    category.value = [...category.options].some((option) => option.value === current.get('category'))
-      ? current.get('category') : '';
-    filter(false);
-  });
+  window.addEventListener('popstate', () => { readUrl(); filter(false); });
+  readUrl();
   filter(false);
 }
