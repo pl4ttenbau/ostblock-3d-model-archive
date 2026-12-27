@@ -1,0 +1,51 @@
+{
+  "slug": "ifa-w50",
+  "status": "ready",
+  "title": "IFA W50",
+  "summary": "A civilian IFA W50 with a muted blue cab and canvas-covered drop-side bed.",
+  "category": "vehicles",
+  "place": "",
+  "period": "",
+  "history": [
+    "A civilian IFA W50 with a muted blue cab and canvas-covered drop-side bed."
+  ],
+  "sources": [
+    {
+      "label": "The creator’s local model library and project preparation records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, manual review and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Assistance in model creation and revision, with manual review and finishing by pl4ttenbau."
+    }
+  ],
+  "preview": {
+    "src": "media/models/ifa-w50/model.gltf",
+    "poster": "media/models/ifa-w50/poster.png",
+    "alt": "A civilian IFA W50 with a muted blue cab and canvas-covered drop-side bed."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/ifa-w50-gltf.zip",
+      "size": "2.3 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  },
+  "prepared": true
+}

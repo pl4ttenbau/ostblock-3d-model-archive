@@ -1,0 +1,38 @@
+{
+  "slug": "replace-with-model-name",
+  "status": "draft",
+  "title": "Model title",
+  "summary": "A short description of the object and what the model represents.",
+  "category": "houses",
+  "place": "Place, if known",
+  "period": "Date or period, if known",
+  "history": [
+    "Describe the real object, its everyday use and the reasons for preserving it.",
+    "Distinguish documented details from reconstruction, interpretation or uncertain details."
+  ],
+  "sources": [
+    { "label": "Describe a reference, photograph or personal recollection", "url": "" }
+  ],
+  "credits": [
+    { "name": "Creator name", "role": "Research, modelling, manual review and finishing" }
+  ],
+  "aiAssistance": [
+    { "name": "Exact AI tool or model used", "role": "Describe its actual contribution" }
+  ],
+  "preview": {
+    "src": "media/models/replace-with-model-name/model.gltf",
+    "poster": "media/models/replace-with-model-name/poster.webp",
+    "alt": "Describe the visible shape and appearance of the model."
+  },
+  "downloads": [
+    { "label": "Download glTF package", "url": "", "size": "" }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": false,
+    "textures": false,
+    "materials": false,
+    "rights": false,
+    "approved": false
+  }
+}

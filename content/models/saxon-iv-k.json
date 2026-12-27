@@ -1,0 +1,70 @@
+{
+  "slug": "saxon-iv-k",
+  "status": "ready",
+  "title": "Saxon IV K",
+  "summary": "A DR-era interpretation of the Saxon IV K, with black bodywork, red running gear and a revised surface finish.",
+  "category": "vehicles",
+  "place": "",
+  "period": "",
+  "history": [
+    "A DR-era interpretation of the Saxon IV K, with black bodywork, red running gear and a revised surface finish.",
+    "The finish follows a DDR-era rebuilt appearance; its markings are a representative interpretation rather than a surveyed reconstruction of one individual locomotive."
+  ],
+  "sources": [
+    {
+      "label": "The creator’s local model library and project preparation records.",
+      "url": ""
+    },
+    {
+      "label": "BR 99 568, Carlsfeld, 9 October 2004 — Bybbisch94 / Christian Gebhardt, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:20041009.BR_99_568_Carlsfeld.Bhf.-034.jpg"
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, manual review and finishing."
+    },
+    {
+      "name": "Bybbisch94 / Christian Gebhardt",
+      "role": "Source photograph of BR 99 568 used in the front-door and number-plate texture. CC BY-SA 4.0."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Assistance in model creation and revision, with manual review and finishing by pl4ttenbau."
+    }
+  ],
+  "preview": {
+    "src": "media/models/saxon-iv-k/model.gltf",
+    "poster": "media/models/saxon-iv-k/poster.png",
+    "alt": "A DR-era interpretation of the Saxon IV K, with black bodywork, red running gear and a revised surface finish."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/saxon-iv-k-gltf.zip",
+      "size": "12.3 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  },
+  "prepared": true,
+  "licenseExceptions": [
+    {
+      "scope": "Photo-derived texture atlas and associated preview images",
+      "license": "CC-BY-SA-4.0",
+      "author": "Bybbisch94 / Christian Gebhardt",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20041009.BR_99_568_Carlsfeld.Bhf.-034.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Front-door and number-plate photo cropped, perspective-corrected, adjusted in colour and brightness, and baked into the texture atlas."
+    }
+  ]
+}

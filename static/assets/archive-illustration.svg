@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 420" fill="none">
+  <defs>
+    <pattern id="windows" x="0" y="0" width="32" height="34" patternUnits="userSpaceOnUse"><rect x="6" y="6" width="16" height="21" fill="#201e1a"/><path d="M14 6v21" stroke="#e9dfc8" stroke-width="2"/></pattern>
+    <pattern id="balconies" x="0" y="0" width="40" height="34" patternUnits="userSpaceOnUse"><rect x="7" y="4" width="23" height="21" fill="#201e1a"/><path d="M3 27h31" stroke="#201e1a" stroke-width="4"/></pattern>
+  </defs>
+  <circle cx="355" cy="164" r="145" fill="#b9251d"/>
+  <path d="m22 382 510-208 22 17L85 420H22Z" fill="#201e1a"/>
+  <path d="M525 21 135 185l-7-15L518 6Z" fill="#201e1a"/>
+  <g transform="translate(24 25) rotate(-6 278 221)">
+    <path d="m89 188 232-20 142 30-231 28Z" fill="#201e1a"/>
+    <path d="M89 188v152l143 36V226Z" fill="#f7f0df" stroke="#201e1a" stroke-width="3"/>
+    <path d="m232 226 231-28v149l-231 29Z" fill="#e9dfc8" stroke="#201e1a" stroke-width="3"/>
+    <path d="M105 208v119l110 27V235Z" fill="url(#balconies)"/>
+    <path d="m246 237 202-24v119l-202 25Z" fill="url(#windows)"/>
+    <path d="m328 347 30-4v18l-30 4Z" fill="#b9251d"/>
+    <path d="m96 186 219-20 7-12-219 20Z" fill="#b9251d"/>
+    <path d="M389 186v-53h9v55m19 5V98h12v98" stroke="#201e1a" stroke-width="5"/>
+  </g>
+  <path d="m63 65 34-15v75l-34 15Z" fill="#b9251d"/>
+  <path d="m45 75 13-6v74l-13 6Z" fill="#201e1a"/>
+  <path d="m466 385 65-26 8 19-65 26Z" fill="#b9251d"/>
+  <path d="m16 236 84-36m-76 53 84-36" stroke="#201e1a" stroke-width="4"/>
+  <g transform="rotate(-12 520 88)">
+    <path d="M500 63h25v25h-25Z" fill="#b9251d"/>
+    <path d="M534 96h16v16h-16Z" stroke="#201e1a" stroke-width="3"/>
+  </g>
+</svg>

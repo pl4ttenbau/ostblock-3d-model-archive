@@ -1,0 +1,51 @@
+{
+  "slug": "harz-house-1",
+  "status": "ready",
+  "title": "Harz house 1",
+  "summary": "A separate Harz house with timber-framed façades, tiled roofs and street-facing doors and windows.",
+  "category": "houses",
+  "place": "Harz",
+  "period": "",
+  "history": [
+    "A separate Harz house with timber-framed façades, tiled roofs and street-facing doors and windows."
+  ],
+  "sources": [
+    {
+      "label": "The creator’s local model library and project preparation records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, manual review and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Assistance in model creation and revision, with manual review and finishing by pl4ttenbau."
+    }
+  ],
+  "preview": {
+    "src": "media/models/harz-house-1/model.gltf",
+    "poster": "media/models/harz-house-1/poster.png",
+    "alt": "A separate Harz house with timber-framed façades, tiled roofs and street-facing doors and windows."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/harz-house-1-gltf.zip",
+      "size": "26.5 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  },
+  "prepared": true
+}

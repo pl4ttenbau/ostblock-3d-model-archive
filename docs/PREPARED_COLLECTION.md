@@ -1,0 +1,21 @@
+# Prepared model collection
+
+Seven models are included in the release build. Each interactive preview loads a plain glTF file with separate binary buffers and textures. Each ZIP preserves the same resource paths and includes a README and available attribution records. Extract the entire folder before importing model.gltf.
+
+| Model | Download package | ZIP size |
+| --- | --- | ---: |
+| B22 garden bungalow | [b22-garden-bungalow-gltf.zip](../static/downloads/b22-garden-bungalow-gltf.zip) | 25.29 MiB |
+| Harz house 1 | [harz-house-1-gltf.zip](../static/downloads/harz-house-1-gltf.zip) | 26.45 MiB |
+| IFA W50 | [ifa-w50-gltf.zip](../static/downloads/ifa-w50-gltf.zip) | 2.28 MiB |
+| MPSB 12 | [mpsb-12-gltf.zip](../static/downloads/mpsb-12-gltf.zip) | 4.45 MiB |
+| PV40 | [pv40-gltf.zip](../static/downloads/pv40-gltf.zip) | 2.64 MiB |
+| Saxon IV K | [saxon-iv-k-gltf.zip](../static/downloads/saxon-iv-k-gltf.zip) | 12.26 MiB |
+| TU6 | [tu6-gltf.zip](../static/downloads/tu6-gltf.zip) | 8.12 MiB |
+
+Run `npm run review` from the project directory and open the local address it prints. No dependency installation is needed. The standalone review-site ZIP can also be extracted and served by any static HTTP server. The review build was checked under a GitHub-style `/archive/` subpath.
+
+The seven selected browser previews load, the ZIP resource bytes match the staged assets, and thirteen automated checks pass. TU6 was exported from the main merged mesh with its Blender source preserved; six selected existing glTF exports were staged. The bungalow and Saxon IV K website copies rebind their existing atlas UV channel to UV0 for browser compatibility; binary buffers, textures and Blender sources remain unchanged.
+
+MPSB 12 currently contains the locomotive only; its separate tender is not included. ZIL-157 and Harz house 2 are deferred. IFA W50 remains the truck in the initial collection.
+
+The seven entries are marked ready following the creator’s publication request. Public creator credit is pl4ttenbau. Original meshes and contributions use CC0; Saxon IV K’s photo-derived texture atlas and associated preview images retain Bybbisch94 / Christian Gebhardt’s CC BY-SA 4.0 credit and terms. Complete notices and CC0 legal text are included in each download.

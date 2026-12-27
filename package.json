@@ -1,0 +1,17 @@
+{
+  "name": "ddr-model-archive",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A portable static archive of DDR 3D models.",
+  "license": "CC0-1.0",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs",
+    "demo": "node scripts/build.mjs --demo --out .preview && node scripts/serve.mjs --dir .preview",
+    "review": "node scripts/build.mjs --review --out .preview && node scripts/serve.mjs --dir .preview",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

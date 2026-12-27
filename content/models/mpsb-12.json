@@ -1,0 +1,52 @@
+{
+  "slug": "mpsb-12",
+  "status": "ready",
+  "title": "MPSB 12",
+  "summary": "A compact steam locomotive from the MPSB collection. This first glTF package contains the locomotive; the separate tender is not included.",
+  "category": "vehicles",
+  "place": "",
+  "period": "",
+  "history": [
+    "A compact steam locomotive from the MPSB collection. This first glTF package contains the locomotive; the separate tender is not included."
+  ],
+  "sources": [
+    {
+      "label": "The creator’s local model library and project preparation records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Handmade mesh, manual revision and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "Light AI use for texturing",
+      "role": "The mesh is handmade by the creator; AI assistance was limited to texture work."
+    }
+  ],
+  "preview": {
+    "src": "media/models/mpsb-12/model.gltf",
+    "poster": "media/models/mpsb-12/poster.png",
+    "alt": "A compact steam locomotive from the MPSB collection. This first glTF package contains the locomotive; the separate tender is not included."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/mpsb-12-gltf.zip",
+      "size": "4.5 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  },
+  "prepared": true,
+  "aiUse": "light"
+}

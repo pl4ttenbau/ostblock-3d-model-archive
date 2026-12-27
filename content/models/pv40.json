@@ -1,0 +1,51 @@
+{
+  "slug": "pv40",
+  "status": "ready",
+  "title": "PV40",
+  "summary": "A PV40 passenger wagon with green and yellow bodywork, manually revised geometry and a consolidated texture atlas.",
+  "category": "vehicles",
+  "place": "",
+  "period": "",
+  "history": [
+    "A PV40 passenger wagon with green and yellow bodywork, manually revised geometry and a consolidated texture atlas."
+  ],
+  "sources": [
+    {
+      "label": "The creator’s local model library and project preparation records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Handmade mesh, manual revision and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Assistance in model creation and revision, with manual review and finishing by pl4ttenbau."
+    }
+  ],
+  "preview": {
+    "src": "media/models/pv40/model.gltf",
+    "poster": "media/models/pv40/poster.png",
+    "alt": "A PV40 passenger wagon with green and yellow bodywork, manually revised geometry and a consolidated texture atlas."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/pv40-gltf.zip",
+      "size": "2.6 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  },
+  "prepared": true
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "b22-garden-bungalow",
+  "status": "ready",
+  "title": "B22 garden bungalow",
+  "summary": "A small garden bungalow with an earthy plaster finish and a shallow felt roof. The model is an interpretation informed by the B22 references.",
+  "category": "houses",
+  "place": "",
+  "period": "",
+  "history": [
+    "A small garden bungalow with an earthy plaster finish and a shallow felt roof. The model is an interpretation informed by the B22 references.",
+    "The available GENEX material guided the original work. Unverified dimensions and unseen details are reconstructed; the model is not a surveyed building."
+  ],
+  "sources": [
+    {
+      "label": "The creator’s local model library and project preparation records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, manual review and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Assistance in model creation and revision, with manual review and finishing by pl4ttenbau."
+    }
+  ],
+  "preview": {
+    "src": "media/models/b22-garden-bungalow/model.gltf",
+    "poster": "media/models/b22-garden-bungalow/poster.png",
+    "alt": "A small garden bungalow with an earthy plaster finish and a shallow felt roof. The model is an interpretation informed by the B22 references."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/b22-garden-bungalow-gltf.zip",
+      "size": "25.3 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  },
+  "prepared": true
+}

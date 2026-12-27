@@ -1,0 +1,8 @@
+dist/
+.preview/
+node_modules/
+.DS_Store
+*.log
+
+# Deferred working records stay local.
+content/models/_deferred-*.json

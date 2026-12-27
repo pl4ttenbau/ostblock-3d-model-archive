@@ -1,0 +1,47 @@
+{
+  "slug": "tu6",
+  "status": "ready",
+  "title": "TU6",
+  "summary": "The orange TU6 locomotive, exported from the merged library model with its body and underframe texture maps.",
+  "category": "vehicles",
+  "place": "",
+  "period": "",
+  "history": [
+    "The orange TU6 locomotive, exported from the merged library model with its body and underframe texture maps."
+  ],
+  "sources": [
+    {
+      "label": "The creator’s local model library and project preparation records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Handmade mesh, manual revision and finishing."
+    }
+  ],
+  "aiAssistance": [],
+  "preview": {
+    "src": "media/models/tu6/model.gltf",
+    "poster": "media/models/tu6/poster.png",
+    "alt": "The orange TU6 locomotive, exported from the merged library model with its body and underframe texture maps."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/tu6-gltf.zip",
+      "size": "8.1 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  },
+  "prepared": true,
+  "aiUse": "none"
+}
