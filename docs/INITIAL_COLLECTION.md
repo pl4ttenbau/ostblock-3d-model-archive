@@ -17,3 +17,7 @@ Decoration has no initial nominations yet. Source paths and preparation observat
 Harz house 2 is retained as an ignored draft (`_deferred-harz-house-2.json`). The later adjoining Fachwerk pair is a different asset and is outside this initial selection.
 
 ZIL-157 is retained as an ignored draft (`_deferred-zil-157.json`). Its prepared assets are stored outside the website project in the private intake folder; Labus / CC BY 4.0 attribution is preserved for any later inclusion. IFA W50 remains the initial truck selection.
+
+## Five additional releases
+
+The creator added ZIS-155, Vitt fisherman’s house, the regional sawmill, Sakhalin A20-7 and the MPSB ABC4 passenger coach. The collection now has twelve ready entries. All use their library asset.json metadata and gltfexport files. MPSB ABC4 is entirely handmade without AI; the other four record substantial assistance.

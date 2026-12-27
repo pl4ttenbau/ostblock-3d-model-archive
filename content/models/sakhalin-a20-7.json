@@ -1,6 +1,6 @@
 {
   "slug": "sakhalin-a20-7",
-  "status": "draft",
+  "status": "ready",
   "prepared": true,
   "assetMetadata": "sakhalin-a20-7",
   "category": "vehicles",
@@ -45,10 +45,10 @@
   ],
   "license": "CC0-1.0",
   "review": {
-    "geometry": false,
-    "textures": false,
-    "materials": false,
-    "rights": false,
-    "approved": false
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
   }
 }

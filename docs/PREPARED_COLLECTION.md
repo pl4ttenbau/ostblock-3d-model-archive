@@ -1,6 +1,6 @@
 # Prepared model collection
 
-Seven models are included in the release build. Each interactive preview loads a plain glTF file with separate binary buffers and textures. Each ZIP preserves the same resource paths and includes a README and available attribution records. Extract the entire folder before importing model.gltf.
+Twelve models are included in the release build. Each interactive preview loads a plain glTF file with separate binary buffers and textures. Each ZIP preserves the same resource paths and includes a README and available attribution records. Extract the entire folder before importing model.gltf.
 
 | Model | Download package | ZIP size |
 | --- | --- | ---: |
@@ -14,15 +14,15 @@ Seven models are included in the release build. Each interactive preview loads a
 
 Run `npm run review` from the project directory and open the local address it prints. No dependency installation is needed. The standalone review-site ZIP can also be extracted and served by any static HTTP server. The review build was checked under a GitHub-style `/archive/` subpath.
 
-The seven selected browser previews load, the ZIP resource bytes match the staged assets, and thirteen automated checks pass. TU6 was exported from the main merged mesh with its Blender source preserved; six selected existing glTF exports were staged. The bungalow and Saxon IV K website copies rebind their existing atlas UV channel to UV0 for browser compatibility; binary buffers, textures and Blender sources remain unchanged.
+The ZIP resource bytes match the staged assets, and fifteen automated checks pass. TU6 was exported from the main merged mesh with its Blender source preserved; six selected existing glTF exports were staged. The bungalow and Saxon IV K website copies rebind their existing atlas UV channel to UV0 for browser compatibility; binary buffers, textures and Blender sources remain unchanged.
 
 MPSB 12 currently contains the locomotive only; its separate tender is not included. ZIL-157 and Harz house 2 are deferred. IFA W50 remains the truck in the initial collection.
 
-The seven entries are marked ready following the creator’s publication request. Public creator credit is pl4ttenbau. Original meshes and contributions use CC0; Saxon IV K’s photo-derived texture atlas and associated preview images retain Bybbisch94 / Christian Gebhardt’s CC BY-SA 4.0 credit and terms. Complete notices and CC0 legal text are included in each download.
+The twelve entries are marked ready following the creator’s publication request. Public creator credit is pl4ttenbau. Original meshes and contributions use CC0; Saxon IV K’s photo-derived texture atlas and associated preview images retain Bybbisch94 / Christian Gebhardt’s CC BY-SA 4.0 credit and terms. Complete notices and CC0 legal text are included in each download.
 
-## Five additions prepared for local review
+## Five recent additions
 
-Run `npm run review` to see all twelve entries. The seven released records remain ready; the following additions are prepared drafts with native poster renders, separate glTF resources and verified ZIP packages. Browser visual review and publication of these additions are pending.
+All twelve records are ready following the creator’s publication request. The following additions include native poster renders, separate glTF resources and verified ZIP packages. Native previews were visually checked; additional browser visual checks depend on browser access.
 
 | Model | Download package |
 | --- | --- |

@@ -81,3 +81,9 @@ Production builds contain seven models and seven ZIP downloads, approximately 17
 ## Five additional models — local preparation
 
 The twelve-entry review build includes five new prepared drafts. The release build still contains the original seven ready models. Existing library exports were copied with referenced binary and texture files unchanged; native glTF UV checks passed. All five were reimported into Blender and rendered sequentially at nice 19, CPU affinity 0–1, two Blender/render threads; process exited 0. The contact sheet was visually inspected with all opaque and glass surfaces present. Five ZIPs passed integrity and byte-for-byte resource checks, and their asset.json metadata matches the library copies. Browser rendering of the five additions remains pending; native render success is not claimed as browser verification.
+
+## Twelve-model metadata release
+
+The creator requested publication of the five additions after supplying their exports. All twelve model records are ready; local production builds contain twelve pages and download ZIPs (approximately 249.5 MiB). Fifteen checks pass. Each ZIP has current bilingual asset.json metadata, descriptions and preserved licence/source records; integrity and exact glTF/buffer/image bytes were checked, including URI-escaped texture filenames. The edited Vitt, A20-7 and MPSB ABC4 English texts were retained and their German descriptions retranslated.
+
+Local builds sync names, descriptions, tags, AI classification and other agreed metadata from the asset-library files; GitHub builds use the committed public copies. Additional native previews were visually checked. Browser access for this chat was unavailable during preparation, so no additional browser visual verification is claimed for the five new entries.

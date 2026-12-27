@@ -1,8 +1,8 @@
 # DDR 3D Archive
 
-An open collection of seven low-poly models, with interactive previews and plain glTF ZIP downloads. Created and maintained by **pl4ttenbau**.
+An open collection of twelve low-poly models, with interactive previews and plain glTF ZIP downloads. Created and maintained by **pl4ttenbau**.
 
-The initial collection includes MPSB 12, Saxon IV K, PV40, IFA W50, TU6, Harz house 1 and the B22 garden bungalow. Original meshes and contributions are shared under CC0; the Saxon IV K photo-derived texture material retains its credited CC BY-SA 4.0 terms. See each model page and the notices in its download. ZIL-157 and Harz house 2 are deferred.
+The collection includes MPSB 12, Saxon IV K, PV40, IFA W50, TU6, Harz house 1, the B22 garden bungalow, ZIS-155, the Vitt fisherman’s house, the regional sawmill, Sakhalin A20-7 and the MPSB ABC4 passenger coach. Original meshes and contributions are shared under CC0; the Saxon IV K photo-derived texture material retains its credited CC BY-SA 4.0 terms. See each model page and the notices in its download. ZIL-157 and Harz house 2 are deferred.
 
 [Website](https://pl4ttenbau.github.io/ostblock-3d-model-archive/) · [Collection and downloads](docs/PREPARED_COLLECTION.md)
 
@@ -57,7 +57,7 @@ Only assets referenced by `ready` entries are copied out of `static/media/` and 
 
 ## Edit model names and descriptions
 
-For the seven library models, edit `asset.json` in the model's folder under `a3d`.
+For the twelve library models, edit `asset.json` in the model's folder under `a3d`.
 `nameEn` and `descEn` supply the English page titles, cards and descriptions.
 German names/descriptions and every category tag are also included in search and
 the catalogue JSON. The first recognised top-level category supplies the existing

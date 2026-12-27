@@ -1,6 +1,6 @@
 {
   "slug": "zis-155",
-  "status": "draft",
+  "status": "ready",
   "prepared": true,
   "assetMetadata": "zis-155",
   "category": "vehicles",
@@ -39,10 +39,10 @@
   ],
   "license": "CC0-1.0",
   "review": {
-    "geometry": false,
-    "textures": false,
-    "materials": false,
-    "rights": false,
-    "approved": false
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
   }
 }
