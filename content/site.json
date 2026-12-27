@@ -4,5 +4,8 @@
   "aiStatement": "Yes, AI was used here, but under the strict leash of my expectations. Nothing is released until it meets the standards I require of it and of myself. It's no \"Claude, do me a mod, make no mistakes\" project.",
   "aiModelStatement": "AI-assisted workflow, but under the strict leash of my expectations. Nothing is released until it meets the standards I require of it and of myself. It's no \"Claude, do me a mod, make no mistakes\" project",
   "repositoryUrl": "https://github.com/pl4ttenbau/ostblock-3d-model-archive",
-  "contactUrl": ""
+  "contactUrl": "",
+  "siteUrl": "https://pl4ttenbau.github.io/ostblock-3d-model-archive/",
+  "socialImage": "media/models/mpsb-12/poster.png",
+  "socialImageAlt": "MPSB 12 steam locomotive from the Eastern 3D Archive"
 }

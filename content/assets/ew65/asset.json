@@ -1,0 +1,17 @@
+{
+  "nameDe": "DDR-Eigenheim EW65",
+  "nameEn": "EW65 family house",
+  "descDe": "Ein kleines Stück DDR-Alltag, mit der markanten Dachform des EW65, verwittertem Putz und Gardinen vor den Fenstern. Ein Gemüsebeet dazu und eine ruhige Dorfstraße – schon wirkt es, als wäre gerade jemand zur Arbeit gegangen.",
+  "descEn": "A little piece of East German everyday life, with the EW65’s distinctive roofline, weathered plaster and curtains in the windows. Give it a vegetable patch and a quiet village road, and it already feels as though somebody has just left for work.",
+  "categories": [
+    "houses",
+    "residential",
+    "DDR",
+    "low-poly"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "substantial",
+  "aiUseNote": "Creator-made house with substantial AI-assisted revisions to windows, facade materials, glazing and texture artwork, directed and manually reviewed by pl4ttenbau.",
+  "license": "CC0-1.0",
+  "triangleCount": 1286
+}

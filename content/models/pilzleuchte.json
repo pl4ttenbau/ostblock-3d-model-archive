@@ -1,0 +1,43 @@
+{
+  "slug": "pilzleuchte",
+  "status": "ready",
+  "prepared": true,
+  "assetMetadata": "pilzleuchte",
+  "category": "decoration",
+  "place": "East Germany",
+  "period": "",
+  "history": [],
+  "sources": [
+    {
+      "label": "Creator’s own model, reference material and project records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Entirely handmade model and textures, without AI assistance."
+    }
+  ],
+  "aiAssistance": [],
+  "preview": {
+    "src": "media/models/pilzleuchte/model.gltf",
+    "poster": "media/models/pilzleuchte/poster.png",
+    "alt": "A slender concrete street lamp topped by a dark mushroom-shaped shade."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/pilzleuchte-gltf.zip",
+      "size": "4.1 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  }
+}

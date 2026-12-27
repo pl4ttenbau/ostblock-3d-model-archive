@@ -119,6 +119,14 @@ For another host, run `npm run build` and upload the **contents of `dist/`** to 
 
 The optional `PAGES_BASE_PATH` environment variable sets the home link on the standalone 404 page for a subdirectory deployment, for example `/archive`. GitHub Actions obtains it automatically. Normal pages already use relative links.
 
+## Search and sharing
+
+`content/site.json` sets `siteUrl` to the final public HTTPS address, including the repository subdirectory and a trailing slash. Update it when moving hosts. `socialImage` and `socialImageAlt` define the default sharing preview; each model uses its own poster.
+
+Production builds generate canonical links, Open Graph and Twitter sharing metadata, Schema.org `3DModel` data, and `sitemap.xml`. The sitemap contains released model pages, the collection, About and Use & share. Filter queries share the collection's canonical URL. Review/demo builds are marked noindex and omit the sitemap; the error page is also noindex. No project-level `robots.txt` is generated, because GitHub project sites do not control the domain-root robots file.
+
+To submit the archive to Google, verify its URL-prefix property in [Search Console](https://search.google.com/search-console/) and submit `sitemap.xml`. If using HTML-file verification, keep the supplied verification file in the built site before verifying. See [Google's sitemap instructions](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap). Structured data describes the models; it does not promise a particular search appearance or ranking.
+
 To test repository-style URLs locally:
 
 ```sh

@@ -51,6 +51,12 @@ async function fixture(t) {
     await mkdir(path.dirname(path.join(root, name)), { recursive: true });
     await cp(path.join(projectRoot, name), path.join(root, name), { recursive: true });
   }
+  const siteFile = path.join(root, 'content/site.json');
+  const site = JSON.parse(await readFile(siteFile, 'utf8'));
+  // Empty collection fixtures still need an existing default sharing image.
+  await writeFile(path.join(root, 'static/media/default.svg'), '<svg xmlns="http://www.w3.org/2000/svg"/>');
+  site.socialImage = 'media/default.svg';
+  await writeFile(siteFile, JSON.stringify(site));
   return root;
 }
 

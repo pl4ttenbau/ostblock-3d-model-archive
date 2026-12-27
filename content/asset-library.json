@@ -13,6 +13,8 @@
     "sakhalin-a20-7": "Vehicles/rail/sakhalin_a20_7/asset.json",
     "mpsb-passenger-wagon": "Vehicles/rail/mpsb_passenger_wagon/asset.json",
     "field-railway-dram": "Vehicles/rail/field_railway_dram/asset.json",
-    "mkd-35-rail-tractor": "Vehicles/rail/mkd_35_rail_tractor/asset.json"
+    "mkd-35-rail-tractor": "Vehicles/rail/mkd_35_rail_tractor/asset.json",
+    "ew65": "Houses/ddr_ew_65/asset.json",
+    "pilzleuchte": "Deco/pilzleuchte/asset.json"
   }
 }

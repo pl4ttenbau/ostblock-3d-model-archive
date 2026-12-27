@@ -1,0 +1,48 @@
+{
+  "slug": "ew65",
+  "status": "ready",
+  "prepared": true,
+  "assetMetadata": "ew65",
+  "category": "houses",
+  "place": "East Germany",
+  "period": "",
+  "history": [],
+  "sources": [
+    {
+      "label": "Creator’s own model, reference material and project records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, manual review and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Creator-made house with substantial AI-assisted revisions to windows, facade materials, glazing and texture artwork, directed and manually reviewed by pl4ttenbau."
+    }
+  ],
+  "preview": {
+    "src": "media/models/ew65/model.gltf",
+    "poster": "media/models/ew65/poster.png",
+    "alt": "EW65 family house with a steep tiled roof, plaster walls, recessed windows and an entrance canopy."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/ew65-gltf.zip",
+      "size": "35.1 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  }
+}

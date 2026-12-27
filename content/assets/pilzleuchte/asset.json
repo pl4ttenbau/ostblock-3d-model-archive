@@ -1,0 +1,18 @@
+{
+  "nameDe": "Pilzleuchte",
+  "nameEn": "Mushroom street lamp",
+  "descDe": "Die vertraute Pilzform über dem Gehweg: eine Leuchte, die an die Straßenbahnhaltestelle, ins Wohngebiet oder auf den Heimweg nach der Spätschicht gehört. Dieses kleine Stück Straßenalltag ist vollständig von Hand und ohne KI entstanden.",
+  "descEn": "A familiar mushroom silhouette above the pavement: the sort of street lamp that belongs beside a tram stop, a housing estate or the walk home after a late shift. This little piece of everyday street furniture was made entirely by hand, without AI.",
+  "categories": [
+    "decoration",
+    "lighting",
+    "street-furniture",
+    "DDR",
+    "low-poly"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "none",
+  "aiUseNote": "Entirely handmade by pl4ttenbau without AI assistance, as explicitly confirmed by the creator.",
+  "license": "CC0-1.0",
+  "triangleCount": 1592
+}

@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { createDemo } from './demo.mjs';
 import { applyMetadata, readMetadata, syncAssets } from './asset-metadata.mjs';
 import { readTriangleCount } from './triangle-count.mjs';
+import { modelSchema, seoHead, siteAddress, sitemap } from './seo.mjs';
 
 export const projectRoot = fileURLToPath(new URL('..', import.meta.url));
 export const categories = { vehicles: 'Vehicles', houses: 'Houses', decoration: 'Decoration' };
@@ -188,7 +189,7 @@ export async function loadModels(root = projectRoot, { review = false } = {}) {
   return { models: models.sort((a, b) => a.title.localeCompare(b.title, 'en')), files };
 }
 
-function layout(site, { title, description = site.description, depth = 0, active = '', body, scripts = [], demo = false }) {
+function layout(site, { title, description = site.description, depth = 0, active = '', body, scripts = [], demo = false, ...seo }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -197,6 +198,7 @@ function layout(site, { title, description = site.description, depth = 0, active
   <meta name="description" content="${escape(description)}">
   ${demo ? '<meta name="robots" content="noindex, nofollow">' : ''}
   <title>${escape(title ? `${title} | ${site.title}` : site.title)}</title>
+  ${seoHead(site, { title, description, ...seo })}
   <link rel="icon" href="${href(depth, 'assets/favicon.svg')}" type="image/svg+xml">
   <link rel="stylesheet" href="${href(depth, 'assets/site.css')}">
   ${scripts.map((name) => `<script type="module" src="${href(depth, `assets/${name}.js`)}"></script>`).join('\n  ')}
@@ -234,7 +236,7 @@ function card(model) {
 }
 
 function home(site, models, demo) {
-  return layout(site, { active: 'collection', scripts: ['catalogue'], demo, body: `
+  return layout(site, { title: 'Free low-poly 3D models in glTF', active: 'collection', scripts: ['catalogue'], demo, body: `
   <div class="wrap">
     ${demo ? '<p class="notice">Local demonstration. The test object below is not part of the historical collection.</p>' : ''}
     <section class="hero" aria-labelledby="intro-title">
@@ -271,7 +273,7 @@ function modelPage(site, model, demo) {
   const aiCredits = ['light', 'minor'].includes(model.aiUse) ? creditList(model.aiAssistance) : `<ul class="credits"><li>${escape(site.aiModelStatement)}</li></ul>${toolCredits.length ? creditList(toolCredits) : ''}`;
   const exceptions = model.licenseExceptions || [];
   const exceptionNotice = exceptions.length ? `<section><h2>Texture licence & attribution</h2>${exceptions.map((item) => `<p><strong>${escape(item.scope)}</strong>: <a href="${escape(item.licenseUrl)}">${escape(item.license)}</a>. Credit <a href="${escape(item.sourceUrl)}">${escape(item.author)}</a>. ${escape(item.changes)}</p>`).join('')}<p>Retain the attribution, source and licence links, and describe changes. Adaptations of the listed CC BY-SA material must use the same licence. This exception does not replace the CC0 dedication of the original mesh.</p></section>` : '';
-  return layout(site, { title: model.title, description: model.summary, depth, demo, scripts: ['viewer'], body: `
+  return layout(site, { title: `${model.title} – low-poly 3D model`, description: model.summary, pagePath: `models/${model.slug}/`, image: model.preview.poster, imageAlt: model.preview.alt, structuredData: modelSchema(site, model), depth, demo, scripts: ['viewer'], body: `
   <div class="wrap">
     <p class="breadcrumb"><a href="${href(depth, 'index.html#collection')}">Back to the collection</a></p>
     ${demo && model.slug === 'viewer-demonstration' ? '<p class="notice">Technical test object. This is a viewer demonstration, not a reconstruction of a DDR object.</p>' : ''}
@@ -296,7 +298,7 @@ function modelPage(site, model, demo) {
 }
 
 function about(site) {
-  return layout(site, { title: 'About the archive', depth: 1, active: 'about', body: `<article class="wrap prose">
+  return layout(site, { title: 'About the archive', description: 'Meet the Eastern 3D Archive: open models preserving vehicles, buildings and everyday history across Eastern Europe and the former Soviet Union.', pagePath: 'about/', depth: 1, active: 'about', body: `<article class="wrap prose">
     <h1>Keep the everyday visible.</h1>
     <p>This archive preserves buildings, vehicles and everyday environments across Eastern Europe and the former Soviet Union through open 3D models.</p>
     <p>It brings together modelling, reference material and historical context, with room for different memories and perspectives.</p>
@@ -309,7 +311,7 @@ function about(site) {
 }
 
 function reuse(site) {
-  return layout(site, { title: 'Use & share', depth: 1, active: 'reuse', body: `<article class="wrap prose">
+  return layout(site, { title: 'Use & share', description: 'Download, adapt and share our low-poly glTF models. Read the CC0 reuse terms, model credits and any separately licensed texture notices.', pagePath: 'reuse/', depth: 1, active: 'reuse', body: `<article class="wrap prose">
     <h1>Use it. Change it.<br>Pass it on.</h1>
     <p>Original models are shared under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>. Each model page and download package identifies any additional terms, including the Saxon IV K’s photo-derived texture material under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
     <h2>What CC0 means</h2><p>For material released under CC0, you can copy, modify and redistribute it, including commercially. Attribution is appreciated but is not a condition imposed by CC0.</p>
@@ -335,9 +337,12 @@ export async function build({ root = projectRoot, out = path.join(root, 'dist'),
   requiredText(site.description, 'description', 'content/site.json');
   requiredText(site.aiStatement, 'aiStatement', 'content/site.json');
   requiredText(site.aiModelStatement, 'aiModelStatement', 'content/site.json');
+  site.siteUrl = siteAddress(site.siteUrl);
+  site.seoDisabled = demo || review;
   for (const field of ['repositoryUrl', 'contactUrl']) if (site[field]) httpsUrl(site[field], `content/site.json ${field}`);
   await syncAssets({ root, libraryRoot: assetLibraryRoot });
   const { models, files } = await loadModels(root, { review });
+  if (site.socialImage) files.set(site.socialImage, await assetFile(root, site.socialImage, 'socialImage'));
   // Validate first. A rejected record must not destroy the last successful build.
   await stat(path.join(root, 'static/vendor/model-viewer/model-viewer.min.js'));
   await rm(out, { recursive: true, force: true });
@@ -367,10 +372,11 @@ export async function build({ root = projectRoot, out = path.join(root, 'dist'),
   await emit('reuse/index.html', reuse(site));
   // A Pages 404 can be served at any unknown depth, so it must not rely on
   // relative stylesheet paths. Normal archive pages remain entirely relative.
-  await emit('404.html', `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found | ${escape(site.title)}</title><style>body{font:1.15rem/1.65 sans-serif;max-width:40rem;margin:12vh auto;padding:1.5rem;background:#e9dfc8;color:#201e1a;border-top:8px solid #b9251d}a{color:#b9251d}a:focus-visible{outline:3px solid #b9251d;outline-offset:4px}</style><main><h1>Page not found.</h1><p>This address does not point to a page in the archive.</p><a href="${escape(basePath + '/index.html')}">Open the archive</a></main></html>\n`);
+  await emit('404.html', `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow"><title>Page not found | ${escape(site.title)}</title><style>body{font:1.15rem/1.65 sans-serif;max-width:40rem;margin:12vh auto;padding:1.5rem;background:#e9dfc8;color:#201e1a;border-top:8px solid #b9251d}a{color:#b9251d}a:focus-visible{outline:3px solid #b9251d;outline-offset:4px}</style><main><h1>Page not found.</h1><p>This address does not point to a page in the archive.</p><a href="${escape(basePath + '/index.html')}">Open the archive</a></main></html>\n`);
   for (const model of models) await emit(`models/${model.slug}/index.html`, modelPage(site, model, demo));
   await writeFile(path.join(out, 'catalogue.json'), JSON.stringify(models.map(({ review, ...publicModel }) => publicModel), null, 2) + '\n');
   await writeFile(path.join(out, '.nojekyll'), '');
+  if (!site.seoDisabled) await writeFile(path.join(out, 'sitemap.xml'), sitemap(site, models));
   for (const document of ['COPYING.txt', 'THIRD_PARTY_NOTICES.md']) await cp(path.join(root, document), path.join(out, document));
   let total = 0;
   async function measure(directory) {
