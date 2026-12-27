@@ -6,6 +6,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { build, inspectGlb, inspectTextureCoordinates, loadModels, projectRoot } from '../scripts/build.mjs';
 import { createDemo } from '../scripts/demo.mjs';
+import { syncAssets } from '../scripts/asset-metadata.mjs';
 
 async function fixture(t) {
   const root = await mkdtemp(path.join(tmpdir(), 'ddr-archive-test-'));
@@ -44,6 +45,87 @@ async function htmlFiles(directory) {
   }
   return files;
 }
+
+test('library asset.json drives pages and search, remains portable, and filters non-selfmade assets', async (t) => {
+  const root = await fixture(t);
+  const library = await mkdtemp(path.join(tmpdir(), 'ddr-library-test-'));
+  t.after(() => rm(library, { recursive: true, force: true }));
+  const relative = 'Models/test-object/asset.json';
+  const filename = path.join(library, relative);
+  await mkdir(path.dirname(filename), { recursive: true });
+  const metadata = {
+    nameDe: 'Handgebautes Modell', nameEn: 'Library title',
+    descDe: 'Neue deutsche Beschreibung.', descEn: 'A new description <with brackets>.',
+    categories: ['houses', 'railway', 'saxony'], selfmadeOnly: true,
+    aiUse: 'minor', aiUseNote: 'Handmade mesh; texture assistance only.', license: 'CC0-1.0',
+    privateWorkingNotes: 'This must never enter a public metadata copy.'
+  };
+  await writeFile(filename, JSON.stringify(metadata));
+  await writeFile(path.join(root, 'content/asset-library.json'), JSON.stringify({ models: { 'test-object': relative } }));
+  await readyRecord(root, (record) => {
+    record.assetMetadata = 'test-object';
+    record.history = [record.summary, 'Additional historical context stays intact.'];
+  });
+  await build({ root, assetLibraryRoot: library });
+  const htmlPath = path.join(root, 'dist/models/test-object/index.html');
+  const html = await readFile(htmlPath, 'utf8');
+  assert.match(html, /Library title/);
+  assert.match(html, /A new description &lt;with brackets&gt;/);
+  assert.match(html, /Additional historical context stays intact/);
+  assert.match(html, /Handmade mesh; texture assistance only/);
+  const home = await readFile(path.join(root, 'dist/index.html'), 'utf8');
+  assert.match(home, /Handgebautes Modell/);
+  assert.match(home, /railway saxony/);
+  const copy = await readFile(path.join(root, 'content/assets/test-object/asset.json'), 'utf8');
+  assert.doesNotMatch(copy, /privateWorkingNotes|never enter/);
+  const catalogue = JSON.parse(await readFile(path.join(root, 'dist/catalogue.json')));
+  assert.equal(catalogue[0].descDe, metadata.descDe);
+  // GitHub builds without the local library and must produce the same page.
+  await build({ root });
+  assert.equal(await readFile(htmlPath, 'utf8'), html);
+  metadata.descEn = 'Edited in the model folder.';
+  metadata.aiUse = 'none';
+  await writeFile(filename, JSON.stringify(metadata));
+  await build({ root, assetLibraryRoot: library });
+  const changed = await readFile(htmlPath, 'utf8');
+  assert.match(changed, /Edited in the model folder/);
+  assert.doesNotMatch(changed, /<h3>AI assistance<\/h3>/);
+  metadata.selfmadeOnly = false;
+  await writeFile(filename, JSON.stringify(metadata));
+  assert.equal((await build({ root, assetLibraryRoot: library })).models, 0);
+  await assert.rejects(readFile(htmlPath));
+  await assert.rejects(readFile(path.join(root, 'dist/media/demo/preview.glb')));
+});
+
+test('invalid or incomplete library metadata cannot replace a good build or copy private fields', async (t) => {
+  const root = await fixture(t);
+  const library = await mkdtemp(path.join(tmpdir(), 'ddr-library-invalid-'));
+  t.after(() => rm(library, { recursive: true, force: true }));
+  const relative = 'Models/test-object/asset.json';
+  const filename = path.join(library, relative);
+  await mkdir(path.dirname(filename), { recursive: true });
+  const metadata = { nameDe: 'Modell', nameEn: 'Model', descDe: '', descEn: 'Description', categories: ['vehicles'], selfmadeOnly: true, aiUse: 'none', license: 'CC0-1.0' };
+  await writeFile(filename, JSON.stringify(metadata));
+  const manifest = path.join(root, 'content/asset-library.json');
+  await writeFile(manifest, JSON.stringify({ models: { 'test-object': relative } }));
+  await readyRecord(root, (record) => { record.assetMetadata = 'test-object'; });
+  await build({ root, assetLibraryRoot: library });
+  const before = await readFile(path.join(root, 'dist/index.html'), 'utf8');
+  metadata.aiUse = 'sometimes';
+  await writeFile(filename, JSON.stringify(metadata));
+  await assert.rejects(build({ root, assetLibraryRoot: library }), /aiUse must be/);
+  assert.equal(await readFile(path.join(root, 'dist/index.html'), 'utf8'), before);
+  metadata.aiUse = 'minor';
+  metadata.textureSources = [{ url: 'javascript:alert(1)' }];
+  await writeFile(filename, JSON.stringify(metadata));
+  await assert.rejects(syncAssets({ root, libraryRoot: library }), /source URL must be HTTPS/);
+  delete metadata.textureSources;
+  await writeFile(filename, JSON.stringify(metadata));
+  await writeFile(manifest, JSON.stringify({ models: { 'test-object': relative, missing: 'Models/missing/asset.json' } }));
+  await assert.rejects(syncAssets({ root, libraryRoot: library }), /refusing a partial sync/);
+  await readyRecord(root, (record) => { record.assetMetadata = '../private'; });
+  await assert.rejects(loadModels(root), /use a model slug/);
+});
 
 test('production starts with an honest empty catalogue and complete local viewer runtime', async (t) => {
   const root = await fixture(t);

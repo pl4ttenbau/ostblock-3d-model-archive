@@ -2,6 +2,7 @@ import { cp, mkdir, readFile, readdir, realpath, rm, stat, writeFile } from 'nod
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createDemo } from './demo.mjs';
+import { applyMetadata, readMetadata, syncAssets } from './asset-metadata.mjs';
 
 export const projectRoot = fileURLToPath(new URL('..', import.meta.url));
 export const categories = { vehicles: 'Vehicles', houses: 'Houses', decoration: 'Decoration' };
@@ -123,6 +124,11 @@ export async function loadModels(root = projectRoot, { review = false } = {}) {
     catch { fail(label, 'invalid JSON'); }
     if (!model || !['draft', 'ready'].includes(model.status)) fail(label, 'status must be draft or ready');
     if (model.status === 'draft' && !(review && model.prepared === true)) continue;
+    if (model.assetMetadata !== undefined) {
+      const metadata = await readMetadata(root, model.assetMetadata);
+      if (!metadata.selfmadeOnly) continue;
+      applyMetadata(model, metadata);
+    }
     for (const key of ['slug', 'title', 'summary', 'category']) requiredText(model[key], key, label);
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(model.slug)) fail(label, 'slug must use lowercase letters, numbers and single hyphens');
     if (slugs.has(model.slug)) fail(label, `duplicate slug ${model.slug}`);
@@ -208,7 +214,7 @@ function layout(site, { title, description = site.description, depth = 0, active
 }
 
 function card(model) {
-  return `<li class="model-card" data-model-card data-category="${escape(model.category)}" data-search="${escape([model.title, model.summary, model.place, model.period, categories[model.category]].filter(Boolean).join(' '))}">
+  return `<li class="model-card" data-model-card data-category="${escape(model.category)}" data-search="${escape([model.title, model.summary, model.nameDe, model.descDe, ...(model.tags || []), model.place, model.period, categories[model.category]].filter(Boolean).join(' '))}">
     <a href="models/${escape(model.slug)}/index.html" tabindex="-1" aria-hidden="true"><img src="${escape(model.preview.poster)}" alt="" loading="lazy" width="640" height="480"></a>
     <h3><a href="models/${escape(model.slug)}/index.html">${escape(model.title)}</a></h3>
     <p class="metadata">${escape([categories[model.category], model.place].filter(Boolean).join(' / '))}</p>
@@ -250,7 +256,7 @@ function modelPage(site, model, demo) {
   }[model.license];
   const creditList = (items) => `<ul class="credits">${items.map((item) => `<li><strong>${escape(item.name)}</strong>: ${escape(item.role)}</li>`).join('')}</ul>`;
   const toolCredits = (model.aiAssistance || []).filter((item) => item.name !== 'AI-assisted workflow');
-  const aiCredits = model.aiUse === 'light' ? creditList(model.aiAssistance) : `<ul class="credits"><li>${escape(site.aiModelStatement)}</li></ul>${toolCredits.length ? creditList(toolCredits) : ''}`;
+  const aiCredits = ['light', 'minor'].includes(model.aiUse) ? creditList(model.aiAssistance) : `<ul class="credits"><li>${escape(site.aiModelStatement)}</li></ul>${toolCredits.length ? creditList(toolCredits) : ''}`;
   const exceptions = model.licenseExceptions || [];
   const exceptionNotice = exceptions.length ? `<section><h2>Texture licence & attribution</h2>${exceptions.map((item) => `<p><strong>${escape(item.scope)}</strong>: <a href="${escape(item.licenseUrl)}">${escape(item.license)}</a>. Credit <a href="${escape(item.sourceUrl)}">${escape(item.author)}</a>. ${escape(item.changes)}</p>`).join('')}<p>Retain the attribution, source and licence links, and describe changes. Adaptations of the listed CC BY-SA material must use the same licence. This exception does not replace the CC0 dedication of the original mesh.</p></section>` : '';
   return layout(site, { title: model.title, description: model.summary, depth, demo, scripts: ['viewer'], body: `
@@ -303,7 +309,7 @@ function reuse(site) {
   </article>` });
 }
 
-export async function build({ root = projectRoot, out = path.join(root, 'dist'), demo = false, review = false, basePath = process.env.PAGES_BASE_PATH || '' } = {}) {
+export async function build({ root = projectRoot, out = path.join(root, 'dist'), demo = false, review = false, assetLibraryRoot = process.env.ASSET_LIBRARY_ROOT, basePath = process.env.PAGES_BASE_PATH || '' } = {}) {
   root = path.resolve(root);
   out = path.resolve(out);
   const relativeOut = path.relative(root, out);
@@ -318,6 +324,7 @@ export async function build({ root = projectRoot, out = path.join(root, 'dist'),
   requiredText(site.aiStatement, 'aiStatement', 'content/site.json');
   requiredText(site.aiModelStatement, 'aiModelStatement', 'content/site.json');
   for (const field of ['repositoryUrl', 'contactUrl']) if (site[field]) httpsUrl(site[field], `content/site.json ${field}`);
+  await syncAssets({ root, libraryRoot: assetLibraryRoot });
   const { models, files } = await loadModels(root, { review });
   // Validate first. A rejected record must not destroy the last successful build.
   await stat(path.join(root, 'static/vendor/model-viewer/model-viewer.min.js'));

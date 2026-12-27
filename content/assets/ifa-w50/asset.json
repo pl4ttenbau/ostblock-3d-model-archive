@@ -1,0 +1,16 @@
+{
+  "nameDe": "IFA W50 mit Planenaufbau",
+  "nameEn": "IFA W50 covered truck",
+  "descDe": "1965 rollte der erste IFA W50 in Ludwigsfelde vom Band. Wenig später vergingen kaum ein paar Minuten irgendwo im Osten, ohne dass einer auf wichtiger Mission vorbeikam.",
+  "descEn": "In 1965, the first IFA W50 truck rolled out of Ludwigsfelde. A little later, hardly a few minutes would pass anywhere in the East without one going by on important duty.",
+  "categories": [
+    "vehicles",
+    "road",
+    "trucks",
+    "DDR"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "substantial",
+  "aiUseNote": "Geometry and materials developed with AI assistance, guided, manually revised and reviewed by pl4ttenbau.",
+  "license": "CC0-1.0"
+}

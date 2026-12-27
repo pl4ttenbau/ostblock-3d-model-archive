@@ -1,14 +1,10 @@
 {
   "slug": "harz-house-1",
   "status": "ready",
-  "title": "Harz house 1",
-  "summary": "A separate Harz house with timber-framed façades, tiled roofs and street-facing doors and windows.",
   "category": "houses",
   "place": "Harz",
   "period": "",
-  "history": [
-    "A separate Harz house with timber-framed façades, tiled roofs and street-facing doors and windows."
-  ],
+  "history": [],
   "sources": [
     {
       "label": "The creator’s local model library and project preparation records.",
@@ -47,5 +43,6 @@
     "rights": true,
     "approved": true
   },
-  "prepared": true
+  "prepared": true,
+  "assetMetadata": "harz-house-1"
 }

@@ -55,7 +55,39 @@ dist/                       Generated production website (ignored)
 
 Only assets referenced by `ready` entries are copied out of `static/media/` and `static/downloads/`. Unreferenced files and drafts do not appear in the generated website. The source repository itself will be public if using free GitHub Pages: **keep private working models, private notes and unpublished reference photographs outside this project**.
 
-## Add a model
+## Edit model names and descriptions
+
+For the seven library models, edit `asset.json` in the model's folder under `a3d`.
+`nameEn` and `descEn` supply the English page titles, cards and descriptions.
+German names/descriptions and every category tag are also included in search and
+the catalogue JSON. The first recognised top-level category supplies the existing
+Vehicles/Houses/Decoration filter. `aiUse` accepts `none`, `minor`, or `substantial`;
+`none` hides the AI section and `minor` displays the model's `aiUseNote`.
+Only bound assets with `selfmadeOnly: true` enter the site.
+
+Local builds automatically sync the mapped files from the library. You can also
+sync without building:
+
+```sh
+npm run sync-assets
+npm run build
+```
+
+`content/asset-library.json` maps stable model slugs to library-relative paths.
+The synced public copies live in `content/assets/<slug>/asset.json`. Commit those
+copies with the website changes: GitHub Pages builds from them because the runner
+cannot access your laptop. Only the documented catalogue fields are copied;
+unrelated private working notes are excluded. When the library lives elsewhere,
+set `ASSET_LIBRARY_ROOT` to its root. A partial local library or malformed metadata
+stops the build instead of silently publishing stale descriptions.
+
+Site-specific previews, downloads, publication checks, contributor credits,
+historical context and existing scoped licence notices remain in
+`content/models/<slug>.json`. Its `assetMetadata` field names the matching metadata
+slug. Keep visual alt text descriptive of the image rather than replacing it with
+historical copy. Publication still requires a ready site record and its reviews.
+
+## Add another model
 
 1. Copy `content/models/_template.json` to a descriptive filename such as `example-station.json`. Files beginning with `_` are ignored.
 2. Keep `status` as `draft` while preparing it. Use a unique lowercase slug, for example `example-station`.

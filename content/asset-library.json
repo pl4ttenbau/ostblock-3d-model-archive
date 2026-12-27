@@ -1,0 +1,11 @@
+{
+  "models": {
+    "mpsb-12": "Vehicles/rail/MPSB_12/asset.json",
+    "saxon-iv-k": "Vehicles/rail/saechs_iv_k/asset.json",
+    "pv40": "Vehicles/rail/PV40/asset.json",
+    "ifa-w50": "Vehicles/road/ifa_w50/asset.json",
+    "tu6": "Vehicles/rail/tu6/asset.json",
+    "harz-house-1": "Houses/harz_houses/harz_house_1/asset.json",
+    "b22-garden-bungalow": "Deco/b22_garden_bungalow/asset.json"
+  }
+}

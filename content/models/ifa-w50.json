@@ -1,14 +1,10 @@
 {
   "slug": "ifa-w50",
   "status": "ready",
-  "title": "IFA W50",
-  "summary": "A civilian IFA W50 with a muted blue cab and canvas-covered drop-side bed.",
   "category": "vehicles",
   "place": "",
   "period": "",
-  "history": [
-    "A civilian IFA W50 with a muted blue cab and canvas-covered drop-side bed."
-  ],
+  "history": [],
   "sources": [
     {
       "label": "The creator’s local model library and project preparation records.",
@@ -47,5 +43,6 @@
     "rights": true,
     "approved": true
   },
-  "prepared": true
+  "prepared": true,
+  "assetMetadata": "ifa-w50"
 }

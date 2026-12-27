@@ -1,14 +1,10 @@
 {
   "slug": "tu6",
   "status": "ready",
-  "title": "TU6",
-  "summary": "The orange TU6 locomotive, exported from the merged library model with its body and underframe texture maps.",
   "category": "vehicles",
   "place": "",
   "period": "",
-  "history": [
-    "The orange TU6 locomotive, exported from the merged library model with its body and underframe texture maps."
-  ],
+  "history": [],
   "sources": [
     {
       "label": "The creator’s local model library and project preparation records.",
@@ -43,5 +39,5 @@
     "approved": true
   },
   "prepared": true,
-  "aiUse": "none"
+  "assetMetadata": "tu6"
 }

@@ -1,0 +1,17 @@
+{
+  "nameDe": "Harzer Fachwerkhaus 1",
+  "nameEn": "Harz timber-framed house 1",
+  "descDe": "Ein Harzer Haus mit hellen Gefachen, dunklem Fachwerk und rotem Ziegeldach. Unterschiedliche Fensteraufteilungen und Türen zur Straße geben den Fassaden den unregelmäßigen Rhythmus einer bewohnten Altstadt.",
+  "descEn": "A Harz house with pale infill, dark timber framing and a red tiled roof. Different window arrangements and street-facing doors give its façades the irregular rhythm of a lived-in old town.",
+  "categories": [
+    "houses",
+    "residential",
+    "half-timbered",
+    "harz",
+    "DDR"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "substantial",
+  "aiUseNote": "Created through an AI-assisted modeling and texturing workflow, with manual review, revision and finishing by pl4ttenbau.",
+  "license": "CC0-1.0"
+}

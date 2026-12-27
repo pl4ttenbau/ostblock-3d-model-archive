@@ -1,0 +1,16 @@
+{
+  "nameDe": "B22-Gartenbungalow",
+  "nameEn": "B22 garden bungalow",
+  "descDe": "Ein kleiner Gartenbungalow mit verwittertem Putz, flachem Dach mit Dachpappe und einer einfachen Eingangsstufe. Die B22-Vorlagen standen Pate für diesen Rückzugsort zwischen Gemüsebeeten und Gartenzäunen.",
+  "descEn": "A small garden bungalow with weathered plaster, a low felt roof and a simple front step. The B22 references informed this interpretation of a quiet retreat between vegetable beds and garden fences.",
+  "categories": [
+    "houses",
+    "garden",
+    "bungalows",
+    "DDR"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "substantial",
+  "aiUseNote": "Geometry and texture work developed with AI assistance, guided, manually revised and reviewed by pl4ttenbau.",
+  "license": "CC0-1.0"
+}

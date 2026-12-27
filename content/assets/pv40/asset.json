@@ -1,0 +1,16 @@
+{
+  "nameDe": "PV40-Personenwagen",
+  "nameEn": "PV40 passenger wagon",
+  "descDe": "Tausende dieser sowjetischen Schmalspur-Personenwagen wurden im Werk Kambarka gebaut. Und wo heute noch Züge auf 750 mm Spurweite fahren, sind sie kaum wegzudenken.",
+  "descEn": "Thousands of these Soviet narrow-gauge coaches were built at the Kambarka factory, and they are still hard to miss wherever 750 mm trains still run.",
+  "categories": [
+    "vehicles",
+    "railway",
+    "passenger-wagon",
+    "narrow-gauge"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "minor",
+  "aiUseNote": "Original mesh handmade by pl4ttenbau. AI assistance with texture work and refinements, followed by manual revision and finishing.",
+  "license": "CC0-1.0"
+}

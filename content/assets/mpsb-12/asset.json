@@ -1,0 +1,16 @@
+{
+  "nameDe": "MPSB 12",
+  "nameEn": "MPSB 12",
+  "descDe": "Das letzte Arbeitspferd der Mecklenburg-Pommerschen Schmalspurbahn rund um Friedland. Zum Glück erhalten geblieben; leider nicht in Ostdeutschland.",
+  "descEn": "The last workhorse of the Mecklenburg-Pommersche Schmalspurbahn around Friedland. Luckily, it made it out alive; sadly, not in Eastern Germany.",
+  "categories": [
+    "vehicles",
+    "railway",
+    "steam",
+    "narrow-gauge"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "minor",
+  "aiUseNote": "Handmade mesh. Light AI assistance for texture work; manually reviewed and finished by pl4ttenbau.",
+  "license": "CC0-1.0"
+}

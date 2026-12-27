@@ -1,0 +1,16 @@
+{
+  "nameDe": "TU6-Diesellokomotive",
+  "nameEn": "TU6 diesel locomotive",
+  "descDe": "Eine orange Schmalspur-Diesellok mit hellem Führerhausdach, dunklem Fahrwerk und offenen Endbühnen. Kompakter Charakter für die Werkbahn, vollständig ohne KI entstanden.",
+  "descEn": "An orange narrow-gauge diesel locomotive with a pale cab roof, dark underframe and open end platforms. Compact industrial railway character, made entirely without AI.",
+  "categories": [
+    "vehicles",
+    "railway",
+    "diesel",
+    "narrow-gauge"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "none",
+  "aiUseNote": "Model and textures created without AI, as confirmed by pl4ttenbau. Automated archive conversion does not change this authorship classification.",
+  "license": "CC0-1.0"
+}

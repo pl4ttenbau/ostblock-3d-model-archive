@@ -1,14 +1,10 @@
 {
   "slug": "pv40",
   "status": "ready",
-  "title": "PV40",
-  "summary": "A PV40 passenger wagon with green and yellow bodywork, manually revised geometry and a consolidated texture atlas.",
   "category": "vehicles",
   "place": "",
   "period": "",
-  "history": [
-    "A PV40 passenger wagon with green and yellow bodywork, manually revised geometry and a consolidated texture atlas."
-  ],
+  "history": [],
   "sources": [
     {
       "label": "The creator’s local model library and project preparation records.",
@@ -47,5 +43,6 @@
     "rights": true,
     "approved": true
   },
-  "prepared": true
+  "prepared": true,
+  "assetMetadata": "pv40"
 }

@@ -1,0 +1,25 @@
+{
+  "nameDe": "Sächsische IV K",
+  "nameEn": "Saxon IV K",
+  "descDe": "Der Klassiker unter den sächsischen Schmalspurlokomotiven. Heizt seit 1889 die Häuser.",
+  "descEn": "The most classic of Saxon narrow gauge locomotives. Heating homes since 1889",
+  "categories": [
+    "vehicles",
+    "railway",
+    "saxony",
+    "DDR"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "minor",
+  "aiUseNote": "Creator-made model with AI assistance during surface, texture and detail revisions, followed by manual review and finishing.",
+  "license": "CC0-1.0",
+  "textureSources": [
+    {
+      "author": "Bybbisch94 / Christian Gebhardt",
+      "title": "20041009.BR 99 568 Carlsfeld.Bhf.-034.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:20041009.BR_99_568_Carlsfeld.Bhf.-034.jpg",
+      "sourceLicense": "CC-BY-SA-4.0",
+      "use": "Source photograph used for the front-door and number-plate texture; cropped, perspective-corrected, warped, darkened and baked into the atlas."
+    }
+  ]
+}

@@ -1,14 +1,10 @@
 {
   "slug": "mpsb-12",
   "status": "ready",
-  "title": "MPSB 12",
-  "summary": "A compact steam locomotive from the MPSB collection. This first glTF package contains the locomotive; the separate tender is not included.",
   "category": "vehicles",
   "place": "",
   "period": "",
-  "history": [
-    "A compact steam locomotive from the MPSB collection. This first glTF package contains the locomotive; the separate tender is not included."
-  ],
+  "history": [],
   "sources": [
     {
       "label": "The creator’s local model library and project preparation records.",
@@ -48,5 +44,5 @@
     "approved": true
   },
   "prepared": true,
-  "aiUse": "light"
+  "assetMetadata": "mpsb-12"
 }

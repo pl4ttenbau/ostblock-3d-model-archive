@@ -1,13 +1,10 @@
 {
   "slug": "saxon-iv-k",
   "status": "ready",
-  "title": "Saxon IV K",
-  "summary": "A DR-era interpretation of the Saxon IV K, with black bodywork, red running gear and a revised surface finish.",
   "category": "vehicles",
   "place": "",
   "period": "",
   "history": [
-    "A DR-era interpretation of the Saxon IV K, with black bodywork, red running gear and a revised surface finish.",
     "The finish follows a DDR-era rebuilt appearance; its markings are a representative interpretation rather than a surveyed reconstruction of one individual locomotive."
   ],
   "sources": [
@@ -66,5 +63,6 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "changes": "Front-door and number-plate photo cropped, perspective-corrected, adjusted in colour and brightness, and baked into the texture atlas."
     }
-  ]
+  ],
+  "assetMetadata": "saxon-iv-k"
 }

@@ -26,6 +26,13 @@ Keep private source locations and unfinished work outside the public repository.
 
 ## Entry states
 
+Library-bound records use `assetMetadata` to read `content/assets/<slug>/asset.json`,
+synced from the model's library folder before local builds. `selfmadeOnly: false`
+excludes that model and its assets even if its site record is ready. This is the
+creator's agreed classification of the finished asset; source credits and scoped
+licence notices are maintained separately. Never set publication checks
+automatically merely because library metadata exists.
+
 - `draft`: omitted from public HTML, catalogue data and copied model assets.
 - `ready`: included only if every publication check is explicitly true and the required assets and metadata validate.
 

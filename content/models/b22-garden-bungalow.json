@@ -1,13 +1,10 @@
 {
   "slug": "b22-garden-bungalow",
   "status": "ready",
-  "title": "B22 garden bungalow",
-  "summary": "A small garden bungalow with an earthy plaster finish and a shallow felt roof. The model is an interpretation informed by the B22 references.",
   "category": "houses",
   "place": "",
   "period": "",
   "history": [
-    "A small garden bungalow with an earthy plaster finish and a shallow felt roof. The model is an interpretation informed by the B22 references.",
     "The available GENEX material guided the original work. Unverified dimensions and unseen details are reconstructed; the model is not a surveyed building."
   ],
   "sources": [
@@ -48,5 +45,6 @@
     "rights": true,
     "approved": true
   },
-  "prepared": true
+  "prepared": true,
+  "assetMetadata": "b22-garden-bungalow"
 }
