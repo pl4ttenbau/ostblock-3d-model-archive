@@ -227,7 +227,7 @@ function home(site, models, demo) {
   <div class="wrap">
     ${demo ? '<p class="notice">Local demonstration. The test object below is not part of the historical collection.</p>' : ''}
     <section class="hero" aria-labelledby="intro-title">
-      <div class="hero-copy"><h1 id="intro-title"><span>Our history.</span><span>For everyone.</span></h1>
+      <div class="hero-copy"><h1 id="intro-title"><span>From Stendal</span><span>To Sakhalin</span></h1>
         <p>Buildings, vehicles and everyday life across Eastern Europe and the former Soviet Union. Preserved in 3D, free to explore and share.</p>
         <a class="button" href="#collection">Explore the collection</a>
       </div>

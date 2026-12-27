@@ -51,3 +51,7 @@ A pair of short parallel diagonals and solid/outlined square marks extend the po
 - First real objects and the balance of images against 3D previews.
 - German/English content and how translations are maintained.
 - Contact and contribution workflow once there is an operator and repository.
+
+## Archive name and opening headline
+
+The public name is **Eastern 3D Archive**. The compact poster masthead uses two lines: **From Stendal** / **To Sakhalin**. The introduction covers Eastern Europe and the former Soviet Union. Existing repository and model URLs remain stable.
