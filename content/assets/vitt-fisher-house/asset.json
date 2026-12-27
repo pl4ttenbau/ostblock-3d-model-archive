@@ -8,10 +8,12 @@
     "residential",
     "fishing",
     "ruegen",
-    "DDR"
+    "DDR",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "substantial",
   "aiUseNote": "Created with substantial AI assistance from Caspar for modeling, UVs and texture work, under pl4ttenbau’s direction and manual review.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 2750
 }

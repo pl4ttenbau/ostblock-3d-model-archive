@@ -7,10 +7,12 @@
     "vehicles",
     "road",
     "buses",
-    "soviet-union"
+    "soviet-union",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "substantial",
   "aiUseNote": "Geometry, materials and texture revisions developed with substantial AI assistance, directed, manually reviewed and finished by pl4ttenbau.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 11936
 }

@@ -7,10 +7,12 @@
     "houses",
     "industry",
     "sawmills",
-    "timber"
+    "timber",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "substantial",
   "aiUseNote": "Original reconstruction and subsequent material and texture work developed with substantial AI assistance; directed, manually edited and reviewed by pl4ttenbau.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 4608
 }

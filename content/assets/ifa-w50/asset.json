@@ -7,10 +7,12 @@
     "vehicles",
     "road",
     "trucks",
-    "DDR"
+    "DDR",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "substantial",
   "aiUseNote": "Geometry and materials developed with AI assistance, guided, manually revised and reviewed by pl4ttenbau.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 4500
 }

@@ -91,3 +91,7 @@ Local builds sync names, descriptions, tags, AI classification and other agreed 
 ## Field railway release
 
 Two new entries: field-railway-dram and mkd-35-rail-tractor. Both glTF imports were rendered sequentially at nice 19, affinity 0–1 and two Blender/render threads; process exited 0. Native poster surfaces were visually inspected. Download ZIP integrity and resource bytes match the prepared glTFs. MKD UV mapping was compacted from UV3/UV5 to UV0/UV1 without changing buffer/image data or material assignments. The creator asked to defer LOWA ET50 and the house pair. No browser visual verification is claimed for these additions; browser access was unavailable for this chat.
+
+## Triangle-count metadata
+
+All fourteen assets now carry a measured triangleCount and creator-assigned low-poly tag. Counts are read from delivered glTF default-scene primitives, accounting for indexed and unindexed triangles, strips, fans and mesh instances. Builds refuse stale counts. Model details display triangles; download packages contain matching metadata and triangle notes. Eighteen tests pass, including scene-instance counting and preserving the last good build on a count mismatch.

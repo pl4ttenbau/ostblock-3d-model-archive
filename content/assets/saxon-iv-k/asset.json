@@ -7,7 +7,8 @@
     "vehicles",
     "railway",
     "saxony",
-    "DDR"
+    "DDR",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "minor",
@@ -21,5 +22,6 @@
       "sourceLicense": "CC-BY-SA-4.0",
       "use": "Source photograph used for the front-door and number-plate texture; cropped, perspective-corrected, warped, darkened and baked into the atlas."
     }
-  ]
+  ],
+  "triangleCount": 6866
 }

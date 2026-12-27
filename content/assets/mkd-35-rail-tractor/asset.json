@@ -7,10 +7,12 @@
     "vehicles",
     "railway",
     "narrow-gauge",
-    "soviet-union"
+    "soviet-union",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "substantial",
   "aiUseNote": "Geometry, UV atlas and authored texture maps developed with substantial Codex assistance, directed and reviewed by pl4ttenbau. Historical photographs were used as observation references.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 8587
 }

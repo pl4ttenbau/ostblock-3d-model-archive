@@ -9,6 +9,7 @@
     "node": ">=18"
   },
   "scripts": {
+    "update-triangles": "node scripts/update-triangle-counts.mjs && node scripts/asset-metadata.mjs",
     "sync-assets": "node scripts/asset-metadata.mjs",
     "build": "node scripts/build.mjs",
     "dev": "node scripts/build.mjs && node scripts/serve.mjs",

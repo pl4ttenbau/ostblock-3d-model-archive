@@ -8,10 +8,12 @@
     "railway",
     "passenger-wagon",
     "narrow-gauge",
-    "MPSB"
+    "MPSB",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "none",
   "aiUseNote": "Entirely handmade by pl4ttenbau, including mesh and textures. No AI assistance; explicitly confirmed by the creator.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 16592
 }

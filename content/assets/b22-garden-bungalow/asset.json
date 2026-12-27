@@ -7,10 +7,12 @@
     "houses",
     "garden",
     "bungalows",
-    "DDR"
+    "DDR",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "substantial",
   "aiUseNote": "Geometry and texture work developed with AI assistance, guided, manually revised and reviewed by pl4ttenbau.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 9812
 }

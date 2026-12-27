@@ -147,3 +147,7 @@ The builder rejects production output larger than 900 MiB, leaving margin below 
 First-party starter code, original prose and original SVGs are offered under **CC0 1.0 Universal**, as chosen for the project. See [LICENSE.md](LICENSE.md) and [COPYING.txt](COPYING.txt). This does not apply a licence to any pre-existing model elsewhere in the workspace.
 
 The bundled viewer and its dependencies retain their own licences. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+### Triangle counts
+
+Library asset.json records include `triangleCount`, measured from the default scene of the delivered glTF/GLB, including mesh instances. Model pages display the value. After replacing the website preview/download geometry, run `npm run update-triangles` to refresh library counts and synced metadata, then rebuild and update packages. Builds reject stale counts. The `low-poly` tag is the creator’s classification rather than an automatic threshold.

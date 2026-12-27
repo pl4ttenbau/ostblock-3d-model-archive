@@ -7,10 +7,12 @@
     "vehicles",
     "railway",
     "steam",
-    "narrow-gauge"
+    "narrow-gauge",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "minor",
   "aiUseNote": "Handmade mesh. Light AI assistance for texture work; manually reviewed and finished by pl4ttenbau.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 11319
 }

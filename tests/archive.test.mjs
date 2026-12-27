@@ -8,6 +8,29 @@ import { build, inspectGlb, inspectTextureCoordinates, loadModels, projectRoot }
 import { createDemo } from '../scripts/demo.mjs';
 import { syncAssets } from '../scripts/asset-metadata.mjs';
 import { matchesFilters } from '../static/assets/catalogue.js';
+import { countTriangles } from '../scripts/triangle-count.mjs';
+
+test('triangle counts include scene instances, unindexed faces, strips and fans', () => {
+  const model = { accessors: [{ count: 6 }, { count: 9 }, { count: 5 }],
+    meshes: [{ primitives: [{ indices: 0 }] }, { primitives: [{ attributes: { POSITION: 1 } }] },
+      { primitives: [{ indices: 2, mode: 5 }, { indices: 2, mode: 6 }, { indices: 0, mode: 1 }] }],
+    nodes: [{ mesh: 0, children: [1] }, { mesh: 1 }, { mesh: 0 }], scenes: [{ nodes: [0, 2] }] };
+  assert.equal(countTriangles(model), 7);
+  delete model.scenes;
+  assert.equal(countTriangles(model), 11);
+});
+
+test('stale triangle metadata stops publication and preserves the previous build', async (t) => {
+  const root = await fixture(t);
+  const actual = countTriangles(inspectGlb(createDemo().files.get('media/demo/preview.glb'), 'fixture'));
+  await readyRecord(root, (record) => { record.triangleCount = actual; });
+  await build({ root });
+  const html = await readFile(path.join(root, 'dist/models/test-object/index.html'), 'utf8');
+  assert.match(html, /<dt>Triangles<\/dt>/);
+  await readyRecord(root, (record) => { record.triangleCount = actual + 1; });
+  await assert.rejects(build({ root }), /triangleCount is stale/);
+  assert.equal(await readFile(path.join(root, 'dist/models/test-object/index.html'), 'utf8'), html);
+});
 
 test('tag filters match exact tags and combine with category and accent-insensitive search', () => {
   const card = { category: 'vehicles', tags: ['railway', 'DDR'], search: 'Sächsische IV K locomotive' };

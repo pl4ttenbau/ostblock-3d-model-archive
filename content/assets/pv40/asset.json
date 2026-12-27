@@ -7,10 +7,12 @@
     "vehicles",
     "railway",
     "passenger-wagon",
-    "narrow-gauge"
+    "narrow-gauge",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "minor",
   "aiUseNote": "Original mesh handmade by pl4ttenbau. AI assistance with texture work and refinements, followed by manual revision and finishing.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 8753
 }

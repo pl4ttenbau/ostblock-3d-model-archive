@@ -8,10 +8,12 @@
     "residential",
     "half-timbered",
     "harz",
-    "DDR"
+    "DDR",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "substantial",
   "aiUseNote": "Created through an AI-assisted modeling and texturing workflow, with manual review, revision and finishing by pl4ttenbau.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 2905
 }

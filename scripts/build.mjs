@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createDemo } from './demo.mjs';
 import { applyMetadata, readMetadata, syncAssets } from './asset-metadata.mjs';
+import { readTriangleCount } from './triangle-count.mjs';
 
 export const projectRoot = fileURLToPath(new URL('..', import.meta.url));
 export const categories = { vehicles: 'Vehicles', houses: 'Houses', decoration: 'Decoration' };
@@ -171,6 +172,10 @@ export async function loadModels(root = projectRoot, { review = false } = {}) {
     const previewBytes = await inspectModel(root, model.preview.src, files, `${label} preview.src`);
     if (previewBytes > 50 * 1024 * 1024) fail(label, 'preview exceeds 50 MiB; make a smaller web preview');
     model.preview.bytes = previewBytes;
+    if (model.triangleCount !== undefined) {
+      const actual = await readTriangleCount(files.get(model.preview.src));
+      if (model.triangleCount !== actual) fail(label, `triangleCount is stale: metadata says ${model.triangleCount}, export contains ${actual}`);
+    }
     for (const item of model.downloads) {
       requiredText(item?.label, 'download label', label);
       requiredText(item?.url, 'download URL', label);
@@ -283,7 +288,7 @@ function modelPage(site, model, demo) {
       <section><h2>Credits</h2>${creditList(model.credits)}${model.aiAssistance?.length ? `<h3>AI assistance</h3>${aiCredits}` : ''}</section>
       ${exceptionNotice}
     </div><aside aria-label="Model details and downloads">
-      <section><h2>Model details</h2><dl class="facts"><div><dt>Category</dt><dd>${escape(categories[model.category])}</dd></div>${model.place ? `<div><dt>Place</dt><dd>${escape(model.place)}</dd></div>` : ''}${model.period ? `<div><dt>Period</dt><dd>${escape(model.period)}</dd></div>` : ''}<div><dt>Asset licence</dt><dd>${license}</dd></div></dl></section>
+      <section><h2>Model details</h2><dl class="facts"><div><dt>Category</dt><dd>${escape(categories[model.category])}</dd></div>${model.place ? `<div><dt>Place</dt><dd>${escape(model.place)}</dd></div>` : ''}${model.period ? `<div><dt>Period</dt><dd>${escape(model.period)}</dd></div>` : ''}${model.triangleCount !== undefined ? `<div><dt>Triangles</dt><dd>${model.triangleCount.toLocaleString('en-US')}</dd></div>` : ''}<div><dt>Asset licence</dt><dd>${license}</dd></div></dl></section>
       <section><h2>Downloads</h2>${model.downloads.length ? `<ul class="downloads">${model.downloads.map((item) => `<li><a class="button secondary" href="${href(depth, item.url)}">${escape(item.label)}</a>${item.size ? `<small>${escape(item.size)}</small>` : ''}</li>`).join('')}</ul><p>${exceptions.length ? 'Original mesh: CC0. The photo-derived texture material has separate attribution and share-alike terms; retain the included notices.' : model.license === 'CC0-1.0' ? 'Credit and a link to this archive are appreciated but are not conditions of reuse.' : model.license === 'CC-BY-4.0' ? 'Retain the included author credit, source link, licence and description of changes.' : 'Prepared for local review. Release terms and final credits are still being checked.'}</p>` : '<p>No archive downloads are attached to this technical demonstration.</p>'}</section>
       <a href="${href(depth, 'reuse/index.html')}">About reuse and sharing</a>
     </aside></div>

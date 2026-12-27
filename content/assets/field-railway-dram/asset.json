@@ -6,10 +6,12 @@
   "categories": [
     "vehicles",
     "railway",
-    "narrow-gauge"
+    "narrow-gauge",
+    "low-poly"
   ],
   "selfmadeOnly": true,
   "aiUse": "minor",
   "aiUseNote": "Model created manually with one assisted pass. Textures generated tho.",
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "triangleCount": 1992
 }

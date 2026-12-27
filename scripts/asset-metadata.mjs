@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const projectRoot = fileURLToPath(new URL('..', import.meta.url));
-const fields = ['nameDe', 'nameEn', 'descDe', 'descEn', 'categories', 'selfmadeOnly', 'aiUse', 'aiUseNote', 'license', 'textureSources'];
+const fields = ['nameDe', 'nameEn', 'descDe', 'descEn', 'categories', 'selfmadeOnly', 'aiUse', 'aiUseNote', 'license', 'textureSources', 'triangleCount'];
 const primaryCategories = new Set(['vehicles', 'houses', 'decoration']);
 const fail = (label, message) => { throw new Error(`${label}: ${message}`); };
 
@@ -23,6 +23,7 @@ export function validateMetadata(input, label) {
   if (!Array.isArray(data.categories) || !data.categories.length || data.categories.some((tag) => typeof tag !== 'string' || !tag.trim())) fail(label, 'categories must contain non-empty tags');
   if (!data.categories.some((tag) => primaryCategories.has(tag))) fail(label, 'categories must include vehicles, houses or decoration');
   if (typeof data.selfmadeOnly !== 'boolean') fail(label, 'selfmadeOnly must be a boolean');
+  if (data.triangleCount !== undefined && (!Number.isSafeInteger(data.triangleCount) || data.triangleCount < 0)) fail(label, 'triangleCount must be a non-negative integer');
   if (!['none', 'minor', 'substantial'].includes(data.aiUse)) fail(label, 'aiUse must be none, minor or substantial');
   if (data.aiUseNote !== undefined && typeof data.aiUseNote !== 'string') fail(label, 'aiUseNote must be text');
   if (!['CC0-1.0', 'CC-BY-4.0'].includes(data.license)) fail(label, 'unsupported asset licence');
