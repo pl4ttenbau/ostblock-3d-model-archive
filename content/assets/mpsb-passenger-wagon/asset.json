@@ -1,0 +1,17 @@
+{
+  "nameDe": "MPSB-Personenwagen ABC4",
+  "nameEn": "MPSB ABC4 passenger coach",
+  "descDe": "Ein in Wismar gebauter Personenwagen der Mecklenburg-Pommerschen Schmalspurbahn. Platz für eine Fahrt übers Land auf 600 Millimetern Spurweite – und jedes Teil dieses Modells ist von Hand entstanden.",
+  "descEn": "A Wismar-built passenger coach for the Mecklenburg-Pommersche Schmalspurbahn. Room for a journey through the countryside on 600 mm rails—and every part of this model was made by hand.",
+  "categories": [
+    "vehicles",
+    "railway",
+    "passenger-wagon",
+    "narrow-gauge",
+    "MPSB"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "none",
+  "aiUseNote": "Entirely handmade by pl4ttenbau, including mesh and textures. No AI assistance; explicitly confirmed by the creator.",
+  "license": "CC0-1.0"
+}

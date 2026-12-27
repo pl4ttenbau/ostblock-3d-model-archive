@@ -1,0 +1,54 @@
+{
+  "slug": "sakhalin-a20-7",
+  "status": "draft",
+  "prepared": true,
+  "assetMetadata": "sakhalin-a20-7",
+  "category": "vehicles",
+  "place": "Sakhalin",
+  "period": "",
+  "history": [
+    "Reconstructed from historical photographs; some dimensions, equipment and livery details are interpreted."
+  ],
+  "sources": [
+    {
+      "label": "A20-7 at Kholmsk, 18 September 1987 — Valery Shitov",
+      "url": "https://valerijshitov.narod.ru/Teplovoz/Automotrisa/20-7-1.html"
+    },
+    {
+      "label": "Related Japanese railcar drawing; detailed author/source credits in MAKER.md",
+      "url": "https://www.imuseum.jp/material/files/group/3/kiyou4.pdf#page=84"
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, art direction, manual review and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Geometry, UV atlas and authored texture maps developed with substantial Codex assistance, directed and reviewed by pl4ttenbau. Historical photographs were used as observation references."
+    }
+  ],
+  "preview": {
+    "src": "media/models/sakhalin-a20-7/model.gltf",
+    "poster": "media/models/sakhalin-a20-7/poster.png",
+    "alt": "A dark-green railcar with a pale patched roof, end platforms and weathered metal sides."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/sakhalin-a20-7-gltf.zip",
+      "size": "8.1 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": false,
+    "textures": false,
+    "materials": false,
+    "rights": false,
+    "approved": false
+  }
+}

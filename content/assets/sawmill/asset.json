@@ -1,0 +1,16 @@
+{
+  "nameDe": "Regionales Sägewerk",
+  "nameEn": "Regional sawmill",
+  "descDe": "Stämme kommen, Bretter gehen, und die Säge bleibt in Bewegung. Ein kleines regionales Sägewerk mit Holzständerbau, Sägegleisen, Kesselschornstein und Holzstapeln, die auf ihren Einsatz warten.",
+  "descEn": "Logs arrive, boards leave, and the saw keeps moving. A small regional sawmill with timber framing, carriage rails, a boiler chimney and stacks of wood waiting their turn.",
+  "categories": [
+    "houses",
+    "industry",
+    "sawmills",
+    "timber"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "substantial",
+  "aiUseNote": "Original reconstruction and subsequent material and texture work developed with substantial AI assistance; directed, manually edited and reviewed by pl4ttenbau.",
+  "license": "CC0-1.0"
+}

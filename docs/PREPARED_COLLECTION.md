@@ -19,3 +19,17 @@ The seven selected browser previews load, the ZIP resource bytes match the stage
 MPSB 12 currently contains the locomotive only; its separate tender is not included. ZIL-157 and Harz house 2 are deferred. IFA W50 remains the truck in the initial collection.
 
 The seven entries are marked ready following the creator’s publication request. Public creator credit is pl4ttenbau. Original meshes and contributions use CC0; Saxon IV K’s photo-derived texture atlas and associated preview images retain Bybbisch94 / Christian Gebhardt’s CC BY-SA 4.0 credit and terms. Complete notices and CC0 legal text are included in each download.
+
+## Five additions prepared for local review
+
+Run `npm run review` to see all twelve entries. The seven released records remain ready; the following additions are prepared drafts with native poster renders, separate glTF resources and verified ZIP packages. Browser visual review and publication of these additions are pending.
+
+| Model | Download package |
+| --- | --- |
+| ZIS-155 city bus | [zis-155-gltf.zip](../static/downloads/zis-155-gltf.zip) |
+| Vitt fisherman’s house | [vitt-fisher-house-gltf.zip](../static/downloads/vitt-fisher-house-gltf.zip) |
+| Regional sawmill | [sawmill-gltf.zip](../static/downloads/sawmill-gltf.zip) |
+| Sakhalin A20-7 railcar | [sakhalin-a20-7-gltf.zip](../static/downloads/sakhalin-a20-7-gltf.zip) |
+| MPSB ABC4 passenger coach | [mpsb-passenger-wagon-gltf.zip](../static/downloads/mpsb-passenger-wagon-gltf.zip) |
+
+All five use the exports in their library `gltfexport` folders, with external textures and buffers. MPSB ABC4 is entirely handmade with no AI; the other four record substantial assistance. Each addition’s ZIP includes its bilingual asset.json, glTF and dependencies, CC0 text and available maker/source notes. Reference photos and unrelated files under orig/ are excluded.

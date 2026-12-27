@@ -1,0 +1,17 @@
+{
+  "nameDe": "Sachalin-Triebwagen A20-7",
+  "nameEn": "Sakhalin A20-7 railcar",
+  "descDe": "Ein ehemaliger japanischer Triebwagen im sowjetischen Dienst auf Sachalin: dunkles Bahngrün, ein geflicktes Dach und reichlich Charakter im verbeulten Blech. Nach historischen Fotos rekonstruiert; einige Details bleiben Interpretation.",
+  "descEn": "A former Japanese railcar in Soviet service on Sakhalin: dark railway green, a patched roof and plenty of character in its dented sheet metal. Reconstructed from historical photographs, with some details still interpreted.",
+  "categories": [
+    "vehicles",
+    "railway",
+    "railcars",
+    "sakhalin",
+    "soviet-union"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "substantial",
+  "aiUseNote": "Geometry, UV atlas and authored texture maps developed with substantial Codex assistance, directed and reviewed by pl4ttenbau. Historical photographs were used as observation references.",
+  "license": "CC0-1.0"
+}

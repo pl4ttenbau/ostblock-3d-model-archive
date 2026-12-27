@@ -1,0 +1,16 @@
+{
+  "nameDe": "ZIS-155-Stadtbus",
+  "nameEn": "ZIS-155 city bus",
+  "descDe": "Runde Karosserie, hohe Fensterreihen und eine richtige Falttür: ein sowjetischer Stadtbus mit Charakter für den täglichen Weg zur Arbeit, zum Einkaufen oder zum nächsten Anschluss.",
+  "descEn": "Rounded bodywork, rows of tall windows and a proper folding entrance: a Soviet city bus with plenty of character for the daily journey to work, the shops or the next connection.",
+  "categories": [
+    "vehicles",
+    "road",
+    "buses",
+    "soviet-union"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "substantial",
+  "aiUseNote": "Geometry, materials and texture revisions developed with substantial AI assistance, directed, manually reviewed and finished by pl4ttenbau.",
+  "license": "CC0-1.0"
+}

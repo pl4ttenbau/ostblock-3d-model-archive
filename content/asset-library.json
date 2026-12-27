@@ -6,6 +6,11 @@
     "ifa-w50": "Vehicles/road/ifa_w50/asset.json",
     "tu6": "Vehicles/rail/tu6/asset.json",
     "harz-house-1": "Houses/harz_houses/harz_house_1/asset.json",
-    "b22-garden-bungalow": "Deco/b22_garden_bungalow/asset.json"
+    "b22-garden-bungalow": "Deco/b22_garden_bungalow/asset.json",
+    "zis-155": "Vehicles/road/zis_155/asset.json",
+    "vitt-fisher-house": "Houses/vitt_fisher_house/asset.json",
+    "sawmill": "Industry/sawmill/asset.json",
+    "sakhalin-a20-7": "Vehicles/rail/sakhalin_a20_7/asset.json",
+    "mpsb-passenger-wagon": "Vehicles/rail/mpsb_passenger_wagon/asset.json"
   }
 }

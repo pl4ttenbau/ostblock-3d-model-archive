@@ -1,0 +1,50 @@
+{
+  "slug": "sawmill",
+  "status": "draft",
+  "prepared": true,
+  "assetMetadata": "sawmill",
+  "category": "houses",
+  "place": "",
+  "period": "",
+  "history": [
+    "An original reconstruction of a small regional sawmill. Dimensions and machinery are interpreted rather than a surveyed or mechanically validated installation."
+  ],
+  "sources": [
+    {
+      "label": "Creator’s original model, reference material and project records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, art direction, manual review and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Original reconstruction and subsequent material and texture work developed with substantial AI assistance; directed, manually edited and reviewed by pl4ttenbau."
+    }
+  ],
+  "preview": {
+    "src": "media/models/sawmill/model.gltf",
+    "poster": "media/models/sawmill/poster.png",
+    "alt": "A timber-framed sawmill with a chimney, machinery, logs and stacks of sawn boards."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/sawmill-gltf.zip",
+      "size": "18.5 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": false,
+    "textures": false,
+    "materials": false,
+    "rights": false,
+    "approved": false
+  }
+}

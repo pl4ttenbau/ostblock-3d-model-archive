@@ -1,0 +1,52 @@
+{
+  "slug": "vitt-fisher-house",
+  "status": "draft",
+  "prepared": true,
+  "assetMetadata": "vitt-fisher-house",
+  "category": "houses",
+  "place": "Vitt, Rügen",
+  "period": "",
+  "history": [],
+  "sources": [
+    {
+      "label": "Creator’s original model, reference material and project records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, art direction, manual review and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Created with substantial AI assistance from Caspar for modeling, UVs and texture work, under pl4ttenbau’s direction and manual review."
+    },
+    {
+      "name": "Caspar (Claude)",
+      "role": "Modeling, UV and texture work under the creator’s direction and review."
+    }
+  ],
+  "preview": {
+    "src": "media/models/vitt-fisher-house/model.gltf",
+    "poster": "media/models/vitt-fisher-house/poster.png",
+    "alt": "A whitewashed, timber-framed fisherman’s house with a thick thatched roof."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/vitt-fisher-house-gltf.zip",
+      "size": "2.0 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": false,
+    "textures": false,
+    "materials": false,
+    "rights": false,
+    "approved": false
+  }
+}

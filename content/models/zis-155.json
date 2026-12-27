@@ -1,0 +1,48 @@
+{
+  "slug": "zis-155",
+  "status": "draft",
+  "prepared": true,
+  "assetMetadata": "zis-155",
+  "category": "vehicles",
+  "place": "",
+  "period": "",
+  "history": [],
+  "sources": [
+    {
+      "label": "ZIS-155 reference collection, Moscow Transport Museum",
+      "url": "https://busmuseum.ru/collection/tproduct/854624695062-zis-155"
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, art direction, manual review and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Geometry, materials and texture revisions developed with substantial AI assistance, directed, manually reviewed and finished by pl4ttenbau."
+    }
+  ],
+  "preview": {
+    "src": "media/models/zis-155/model.gltf",
+    "poster": "media/models/zis-155/poster.png",
+    "alt": "A rounded ZIS-155 city bus with tall side windows and folding passenger doors."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/zis-155-gltf.zip",
+      "size": "3.2 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": false,
+    "textures": false,
+    "materials": false,
+    "rights": false,
+    "approved": false
+  }
+}

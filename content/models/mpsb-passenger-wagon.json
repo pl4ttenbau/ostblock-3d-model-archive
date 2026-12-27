@@ -1,0 +1,43 @@
+{
+  "slug": "mpsb-passenger-wagon",
+  "status": "draft",
+  "prepared": true,
+  "assetMetadata": "mpsb-passenger-wagon",
+  "category": "vehicles",
+  "place": "",
+  "period": "",
+  "history": [],
+  "sources": [
+    {
+      "label": "Creator’s original model, reference material and project records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Handmade model and textures; entirely without AI."
+    }
+  ],
+  "aiAssistance": [],
+  "preview": {
+    "src": "media/models/mpsb-passenger-wagon/model.gltf",
+    "poster": "media/models/mpsb-passenger-wagon/poster.png",
+    "alt": "An MPSB ABC4 narrow-gauge passenger coach with windows along both sides."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/mpsb-passenger-wagon-gltf.zip",
+      "size": "4.0 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": false,
+    "textures": false,
+    "materials": false,
+    "rights": false,
+    "approved": false
+  }
+}

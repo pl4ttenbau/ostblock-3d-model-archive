@@ -1,0 +1,17 @@
+{
+  "nameDe": "Fischerhaus aus Vitt",
+  "nameEn": "Vitt fisherman’s house",
+  "descDe": "Gekalkte Wände, dunkles Fachwerk und ein kräftiges Reetdach: ein kleines Fischerhaus aus Vitt auf Rügen, dem die Ostseeküste anzusehen ist.",
+  "descEn": "Limewashed walls, dark timber framing and a thick reed roof: a little fisherman’s house from Vitt on Rügen, with the Baltic coast in its bones.",
+  "categories": [
+    "houses",
+    "residential",
+    "fishing",
+    "ruegen",
+    "DDR"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "substantial",
+  "aiUseNote": "Created with substantial AI assistance from Caspar for modeling, UVs and texture work, under pl4ttenbau’s direction and manual review.",
+  "license": "CC0-1.0"
+}
