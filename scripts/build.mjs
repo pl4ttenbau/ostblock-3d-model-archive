@@ -228,7 +228,7 @@ function home(site, models, demo) {
     ${demo ? '<p class="notice">Local demonstration. The test object below is not part of the historical collection.</p>' : ''}
     <section class="hero" aria-labelledby="intro-title">
       <div class="hero-copy"><h1 id="intro-title"><span>From Stendal</span><span>To Sakhalin</span></h1>
-        <p>Buildings, vehicles and everyday life across Eastern Europe and the former Soviet Union. Preserved in 3D, free to explore and share.</p>
+        <p>Vehicles &amp; architecture of the Eastern bloc. Got a game idea? Here are some starting models.</p>
         <a class="button" href="#collection">Explore the collection</a>
       </div>
       <figure class="hero-illustration"><img src="assets/archive-illustration.svg" alt="" width="580" height="420"></figure>

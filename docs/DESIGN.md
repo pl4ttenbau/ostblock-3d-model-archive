@@ -55,3 +55,5 @@ A pair of short parallel diagonals and solid/outlined square marks extend the po
 ## Archive name and opening headline
 
 The public name is **Eastern 3D Archive**. The compact poster masthead uses two lines: **From Stendal** / **To Sakhalin**. The introduction covers Eastern Europe and the former Soviet Union. Existing repository and model URLs remain stable.
+
+The opening description reads: “Vehicles & architecture of the Eastern bloc. Got a game idea? Here are some starting models.”
