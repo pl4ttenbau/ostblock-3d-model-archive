@@ -228,7 +228,7 @@ function home(site, models, demo) {
     ${demo ? '<p class="notice">Local demonstration. The test object below is not part of the historical collection.</p>' : ''}
     <section class="hero" aria-labelledby="intro-title">
       <div class="hero-copy"><h1 id="intro-title"><span>Our history.</span><span>For everyone.</span></h1>
-        <p>The buildings, objects and everyday life of the DDR. Preserved in 3D, free to explore and share.</p>
+        <p>Buildings, vehicles and everyday life across Eastern Europe and the former Soviet Union. Preserved in 3D, free to explore and share.</p>
         <a class="button" href="#collection">Explore the collection</a>
       </div>
       <figure class="hero-illustration"><img src="assets/archive-illustration.svg" alt="" width="580" height="420"></figure>
@@ -286,7 +286,7 @@ function modelPage(site, model, demo) {
 function about(site) {
   return layout(site, { title: 'About the archive', depth: 1, active: 'about', body: `<article class="wrap prose">
     <h1>Keep the everyday visible.</h1>
-    <p>This archive is being created to preserve the buildings, objects and everyday environments of the DDR through open 3D models.</p>
+    <p>This archive preserves buildings, vehicles and everyday environments across Eastern Europe and the former Soviet Union through open 3D models.</p>
     <p>It brings together modelling, reference material and historical context, with room for different memories and perspectives.</p>
     <h2>Objects with a story</h2><p>Each model is accompanied by what is known about the original, the references used and the people who contributed. Reconstructed or uncertain details are identified openly.</p>
     <h2>Care in the finished work</h2>${paragraphs([site.aiStatement])}

@@ -1,4 +1,4 @@
-# DDR 3D Archive
+# Eastern 3D Archive
 
 An open collection of twelve low-poly models, with interactive previews and plain glTF ZIP downloads. Created and maintained by **pl4ttenbau**.
 

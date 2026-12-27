@@ -3,9 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "A portable static archive of DDR 3D models.",
+  "description": "A portable static archive of 3D models from Eastern Europe and the former Soviet Union.",
   "license": "CC0-1.0",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "sync-assets": "node scripts/asset-metadata.mjs",
     "build": "node scripts/build.mjs",
