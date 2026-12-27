@@ -11,6 +11,8 @@
     "vitt-fisher-house": "Houses/vitt_fisher_house/asset.json",
     "sawmill": "Industry/sawmill/asset.json",
     "sakhalin-a20-7": "Vehicles/rail/sakhalin_a20_7/asset.json",
-    "mpsb-passenger-wagon": "Vehicles/rail/mpsb_passenger_wagon/asset.json"
+    "mpsb-passenger-wagon": "Vehicles/rail/mpsb_passenger_wagon/asset.json",
+    "field-railway-dram": "Vehicles/rail/field_railway_dram/asset.json",
+    "mkd-35-rail-tractor": "Vehicles/rail/mkd_35_rail_tractor/asset.json"
   }
 }

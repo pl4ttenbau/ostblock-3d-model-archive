@@ -1,0 +1,16 @@
+{
+  "nameDe": "MKD-35 Schienentraktor",
+  "nameEn": "MKD-35 Rail Tractor",
+  "descDe": "Der Motor eines MKD-35-Traktors auf dem Fahrgestell eines – egal, es passt! Eine seltene sowjetische Lokomotive für 600 Millimeter Spurweite.",
+  "descEn": "The motor of an MKD-35 tractor, on the chassis of - anyway, it fits! Rare Soviet 600mm locomotive",
+  "categories": [
+    "vehicles",
+    "railway",
+    "narrow-gauge",
+    "soviet-union"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "substantial",
+  "aiUseNote": "Geometry, UV atlas and authored texture maps developed with substantial Codex assistance, directed and reviewed by pl4ttenbau. Historical photographs were used as observation references.",
+  "license": "CC0-1.0"
+}

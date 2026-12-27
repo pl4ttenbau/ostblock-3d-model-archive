@@ -1,0 +1,50 @@
+{
+  "slug": "mkd-35-rail-tractor",
+  "status": "ready",
+  "prepared": true,
+  "assetMetadata": "mkd-35-rail-tractor",
+  "category": "vehicles",
+  "place": "",
+  "period": "",
+  "history": [
+    "The precise original livery and some mechanical details are reconstructed from the available references."
+  ],
+  "sources": [
+    {
+      "label": "Creator’s own model, reference material and project records.",
+      "url": ""
+    }
+  ],
+  "credits": [
+    {
+      "name": "pl4ttenbau",
+      "role": "Model creation, research, manual review and finishing."
+    }
+  ],
+  "aiAssistance": [
+    {
+      "name": "AI-assisted workflow",
+      "role": "Geometry, UV atlas and authored texture maps developed with substantial Codex assistance, directed and reviewed by pl4ttenbau. Historical photographs were used as observation references."
+    }
+  ],
+  "preview": {
+    "src": "media/models/mkd-35-rail-tractor/model.gltf",
+    "poster": "media/models/mkd-35-rail-tractor/poster.png",
+    "alt": "A small green rail tractor with exposed machinery, an open-sided cab and a dark chassis."
+  },
+  "downloads": [
+    {
+      "label": "Download glTF package",
+      "url": "downloads/mkd-35-rail-tractor-gltf.zip",
+      "size": "1.7 MiB · ZIP with glTF, buffers and textures"
+    }
+  ],
+  "license": "CC0-1.0",
+  "review": {
+    "geometry": true,
+    "textures": true,
+    "materials": true,
+    "rights": true,
+    "approved": true
+  }
+}

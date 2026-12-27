@@ -1,0 +1,15 @@
+{
+  "nameDe": "Kipplore (Feldbahn)",
+  "nameEn": "Dram (Field Railway)",
+  "descDe": "Eine von unzähligen: Diese standardisierten Kipploren brachten Kohle aus den Bergwerken und Torf aus dem Moor.",
+  "descEn": "One of a million, these standartized drams carried coal out of mines and torp out of a bog.",
+  "categories": [
+    "vehicles",
+    "railway",
+    "narrow-gauge"
+  ],
+  "selfmadeOnly": true,
+  "aiUse": "minor",
+  "aiUseNote": "Model created manually with one assisted pass. Textures generated tho.",
+  "license": "CC0-1.0"
+}

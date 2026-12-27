@@ -1,6 +1,6 @@
 # Prepared model collection
 
-Twelve models are included in the release build. Each interactive preview loads a plain glTF file with separate binary buffers and textures. Each ZIP preserves the same resource paths and includes a README and available attribution records. Extract the entire folder before importing model.gltf.
+Fourteen models are included in the release build. Each interactive preview loads a plain glTF file with separate binary buffers and textures. Each ZIP preserves the same resource paths and includes a README and available attribution records. Extract the entire folder before importing model.gltf.
 
 | Model | Download package | ZIP size |
 | --- | --- | ---: |
@@ -33,3 +33,7 @@ All twelve records are ready following the creator’s publication request. The 
 | MPSB ABC4 passenger coach | [mpsb-passenger-wagon-gltf.zip](../static/downloads/mpsb-passenger-wagon-gltf.zip) |
 
 All five use the exports in their library `gltfexport` folders, with external textures and buffers. MPSB ABC4 is entirely handmade with no AI; the other four record substantial assistance. Each addition’s ZIP includes its bilingual asset.json, glTF and dependencies, CC0 text and available maker/source notes. Reference photos and unrelated files under orig/ are excluded.
+
+## Field railway additions
+
+The field-railway dram and MKD-35 rail tractor are now ready, bringing the release to fourteen models. Their asset.json metadata has matching German translations; minimal AI use was normalized to minor and USSR to soviet-union. MKD’s UV3/UV5 bindings were compacted to supported UV0/UV1 in the website copy, preserving separate atlas mappings, original buffers and textures. LOWA ET50 and the Stralsund house pair are deferred at the creator’s request.
